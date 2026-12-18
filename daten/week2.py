@@ -1,0 +1,51 @@
+import sys, os, pandas as pd, geopandas as gpd, numpy as np
+work, out = sys.argv[1], sys.argv[2]
+os.makedirs(out, exist_ok=True)
+df = gpd.read_file(f"{work}/out/kinderarmut_plr.geojson").to_crs("EPSG:25833")
+kita = gpd.read_file(f"{work}/raw/kita.geojson").to_crs("EPSG:25833")
+spiel = gpd.read_file(f"{work}/raw/spiel.geojson").to_crs("EPSG:25833")
+kita["geometry"] = kita.geometry.representative_point()
+kita["e_platz"] = pd.to_numeric(kita["e_platz"], errors="coerce")
+kj = gpd.sjoin(kita, df[["plr_id","geometry"]], how="left", predicate="within")
+print("Kitas:", len(kita), "ohne PLR:", kj.plr_id.isna().sum(), "ohne Platzzahl:", kita.e_platz.isna().sum())
+kp = kj.groupby("plr_id").agg(kitas=("plr_id","size"), kita_plaetze=("e_platz","sum")).reset_index()
+df = df.drop(columns=[c for c in ["kitas","kita_plaetze"] if c in df]).merge(kp, on="plr_id", how="left")
+df[["kitas","kita_plaetze"]] = df[["kitas","kita_plaetze"]].fillna(0)
+df["kita_plaetze_pro_kind_u6"] = (df.kita_plaetze / df.kinder_u6).round(2)
+df["jfe_plaetze"] = pd.to_numeric(df["jfe_plaetze"], errors="coerce").fillna(0)
+df["jfe_plaetze_pro_100_kinder_6_18"] = (df.jfe_plaetze / (df.kinder_6_15 + df.jugend_15_18) * 100).round(1)
+# Entfernung vom Zentrum der PLR zum nächsten öffentlichen Spielplatz (m)
+c = df.copy(); c["geometry"] = df.geometry.representative_point()
+nn = gpd.sjoin_nearest(c[["plr_id","geometry"]], spiel[["geometry"]], how="left", distance_col="dist")
+df = df.merge(nn.groupby("plr_id").dist.min().round(-1).rename("meter_zum_naechsten_spielplatz").reset_index(), on="plr_id", how="left")
+# Index
+ok = df.s4.notna() & (df.kom == "gültig") & (df.kinder_u15 >= 200)
+r = lambda col: df.loc[ok, col].rank(pct=True)
+df.loc[ok, "mangel_spiel"] = 1 - r("m2_spiel_pro_kind")
+df.loc[ok, "mangel_jfe"] = 1 - r("jfe_plaetze_pro_100_kinder_6_18")
+df.loc[ok, "mangel_kita"] = 1 - r("kita_plaetze_pro_kind_u6")
+df.loc[ok, "angebots_mangel"] = df.loc[ok, ["mangel_spiel","mangel_jfe","mangel_kita"]].mean(axis=1)
+df.loc[ok, "rang_armut"] = r("s4")
+df["luecke_index"] = (100 * (df.rang_armut + df.angebots_mangel.rank(pct=True)) / 2).round(0)
+df.loc[ok, "luecken_rang"] = df.loc[ok, "luecke_index"].rank(ascending=False, method="min")
+def kat(row):
+    if not ok[row.name]: return "keine Bewertung"
+    a, m = row.rang_armut >= 0.75, row.angebots_mangel >= df.loc[ok,"angebots_mangel"].quantile(0.75)
+    return "hohe Armut + wenig Angebot" if a and m else "hohe Armut, Angebot ok" if a else "wenig Angebot, geringe Armut" if m else "unauffällig"
+df["kategorie"] = df.apply(kat, axis=1)
+print(df.kategorie.value_counts())
+print("Spearman s4 vs Kita-Plätze/Kind:", round(df.loc[ok,["s4","kita_plaetze_pro_kind_u6"]].corr("spearman").iloc[0,1],3))
+print("Spearman s4 vs JFE-Plätze/100:", round(df.loc[ok,["s4","jfe_plaetze_pro_100_kinder_6_18"]].corr("spearman").iloc[0,1],3))
+cols = ["plr_id","plr_name","bezirk","kinder_u15","s4","arme_kinder_schaetzung","spielplaetze","m2_spiel_pro_kind","meter_zum_naechsten_spielplatz",
+        "jfe","jfe_plaetze_pro_100_kinder_6_18","kitas","kita_plaetze_pro_kind_u6","angebots_mangel","luecke_index","luecken_rang","kategorie"]
+t = df[cols].sort_values("luecke_index", ascending=False)
+print(t[t.kategorie=="hohe Armut + wenig Angebot"].head(20).to_string(index=False))
+full = df.drop(columns="geometry")
+with pd.ExcelWriter(f"{out}/luecken_index_plr.xlsx") as w:
+    t.to_excel(w, sheet_name="Index", index=False)
+    full.to_excel(w, sheet_name="alle_Spalten", index=False)
+t.to_csv(f"{out}/datawrapper_daten.csv", index=False)
+g = df[["plr_id","plr_name","geometry"]].copy()
+g["geometry"] = g.geometry.simplify(15)
+g.to_crs("EPSG:4326").to_file(f"{out}/datawrapper_karte_plr.geojson", driver="GeoJSON", COORDINATE_PRECISION=5)
+df.to_crs("EPSG:4326").to_file(f"{out}/luecken_index_plr.geojson", driver="GeoJSON")

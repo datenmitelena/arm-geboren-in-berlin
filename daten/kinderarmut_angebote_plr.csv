@@ -1,0 +1,543 @@
+plr_id,plr_name,bezirk,kinder_u15,s4,arme_kinder_schaetzung,spielplaetze,m2_spiel_pro_kind,meter_zum_naechsten_spielplatz,jfe,jfe_plaetze_pro_100_kinder_6_18,kitas,kita_plaetze_pro_kind_u6,gruen_m2_pro_kind,angebots_mangel,luecke_index,luecken_rang,kategorie
+12200310,Klixstraße,Reinickendorf,1333,53.632,715.0,1.0,3.32,90.0,1.0,0.8,6.0,0.66,13.5,0.8702651515151515,99.0,1.0,hohe Armut + wenig Angebot
+08100521,Schulenburgpark,Neukölln,1587,64.016,1016.0,5.0,3.28,230.0,5.0,9.4,5.0,0.81,28.7,0.6995738636363636,94.0,2.0,hohe Armut + wenig Angebot
+10200525,Schleipfuhl,Marzahn-Hellersdorf,1069,40.955,438.0,2.0,1.81,90.0,2.0,5.5,3.0,0.73,66.1,0.7537878787878788,92.0,3.0,hohe Armut + wenig Angebot
+12200309,Scharnweberstraße,Reinickendorf,1482,47.305,701.0,1.0,3.57,330.0,0.0,6.4,7.0,0.97,19.3,0.7021780303030303,92.0,3.0,hohe Armut + wenig Angebot
+07601238,Marienfelde Nordost,Tempelhof-Schöneberg,406,34.633,141.0,1.0,2.6,600.0,0.0,0.0,1.0,0.67,13.6,0.9017518939393939,91.0,5.0,hohe Armut + wenig Angebot
+12601032,Rollbergesiedlung,Reinickendorf,1361,53.146,723.0,1.0,3.07,320.0,2.0,9.7,1.0,0.68,69.7,0.6586174242424243,91.0,5.0,hohe Armut + wenig Angebot
+01200521,Zwinglistraße,Mitte,616,42.254,260.0,4.0,4.68,0.0,1.0,6.0,4.0,0.76,20.5,0.7173295454545454,91.0,5.0,hohe Armut + wenig Angebot
+08401138,Goldhähnchenweg,Neukölln,503,42.644,214.0,1.0,5.52,180.0,0.0,0.0,0.0,0.81,25.5,0.6898674242424242,90.0,8.0,hohe Armut + wenig Angebot
+01401049,Schulstraße,Mitte,705,48.139,339.0,6.0,3.54,90.0,1.0,9.6,7.0,1.0,24.9,0.6278409090909092,88.0,9.0,hohe Armut + wenig Angebot
+10200420,Gut Hellersdorf,Marzahn-Hellersdorf,1759,44.178,777.0,4.0,2.86,140.0,3.0,7.8,5.0,0.6,152.0,0.6458333333333333,88.0,9.0,hohe Armut + wenig Angebot
+08100417,Braunschweiger Straße,Neukölln,1095,39.085,428.0,3.0,4.93,40.0,2.0,6.7,8.0,0.83,15.0,0.6761363636363636,87.0,11.0,hohe Armut + wenig Angebot
+12200307,Reinickes Hof,Reinickendorf,338,39.13,132.0,2.0,5.76,390.0,0.0,7.3,1.0,0.5,23.4,0.6801609848484849,87.0,11.0,hohe Armut + wenig Angebot
+01300733,Gesundbrunnen,Mitte,1523,46.871,714.0,6.0,4.37,0.0,4.0,8.6,15.0,0.84,41.1,0.615530303030303,86.0,13.0,hohe Armut + wenig Angebot
+10200526,Boulevard Kastanienallee,Marzahn-Hellersdorf,1272,37.616,478.0,5.0,2.25,270.0,2.0,14.2,6.0,0.67,55.2,0.65625,85.0,14.0,hohe Armut + wenig Angebot
+05100312,Eckschanze,Spandau,527,37.524,198.0,2.0,6.26,250.0,0.0,2.9,0.0,0.63,35.8,0.6614583333333334,85.0,14.0,hohe Armut + wenig Angebot
+05200527,Maulbeerallee,Spandau,2461,64.49,1587.0,3.0,4.0,220.0,3.0,7.2,7.0,0.89,63.0,0.5928030303030303,85.0,14.0,"hohe Armut, Angebot ok"
+01300731,Koloniestraße,Mitte,1210,49.477,599.0,7.0,4.31,170.0,2.0,16.3,8.0,0.71,23.6,0.6053503787878787,85.0,14.0,"hohe Armut, Angebot ok"
+12200308,Meller Bogen,Reinickendorf,710,32.213,229.0,3.0,4.85,80.0,2.0,6.6,3.0,0.76,10.1,0.7213541666666667,84.0,18.0,hohe Armut + wenig Angebot
+05100104,Maselake,Spandau,1363,27.841,379.0,6.0,3.65,110.0,1.0,2.0,6.0,0.51,41.5,0.8115530303030303,84.0,18.0,"wenig Angebot, geringe Armut"
+05300737,Gartenfelder Straße,Spandau,1651,35.995,594.0,2.0,3.61,270.0,0.0,9.9,6.0,0.71,55.2,0.6491477272727273,82.0,20.0,hohe Armut + wenig Angebot
+04400833,Schlangenbader Straße,Charlottenburg-Wilmersdorf,444,28.401,126.0,2.0,4.7,120.0,1.0,9.6,2.0,0.51,13.6,0.7244318181818181,82.0,20.0,"wenig Angebot, geringe Armut"
+12601235,Dannenwalder Weg,Reinickendorf,2025,46.98,951.0,0.0,3.11,810.0,1.0,20.6,5.0,0.92,11.9,0.5880681818181819,82.0,20.0,"hohe Armut, Angebot ok"
+10200422,Hellersdorfer Promenade,Marzahn-Hellersdorf,1433,43.787,627.0,0.0,2.65,270.0,3.0,8.9,6.0,0.94,73.6,0.5923295454545454,82.0,20.0,"hohe Armut, Angebot ok"
+10200419,Havelländer Ring,Marzahn-Hellersdorf,774,29.912,232.0,0.0,1.67,300.0,0.0,17.1,2.0,0.59,28.9,0.7033617424242424,82.0,20.0,"wenig Angebot, geringe Armut"
+11300826,Frankfurter Allee Süd,Lichtenberg,1375,32.214,443.0,7.0,4.88,320.0,2.0,5.8,5.0,0.87,16.7,0.670217803030303,81.0,25.0,hohe Armut + wenig Angebot
+04500936,Droysenstraße,Charlottenburg-Wilmersdorf,524,25.567,134.0,2.0,5.44,190.0,0.0,0.0,3.0,0.58,11.6,0.7892992424242424,81.0,25.0,"wenig Angebot, geringe Armut"
+08301037,Gropiusstadt Süd-Ost,Neukölln,1830,42.063,770.0,1.0,3.5,30.0,0.0,19.4,5.0,0.74,29.4,0.5963541666666667,81.0,25.0,"hohe Armut, Angebot ok"
+08100209,Glasower Straße,Neukölln,1026,39.632,407.0,2.0,4.68,100.0,1.0,3.9,16.0,1.22,14.3,0.6081912878787878,81.0,25.0,"hohe Armut, Angebot ok"
+01300732,Soldiner Straße,Mitte,1473,48.066,708.0,6.0,4.73,200.0,2.0,11.0,8.0,0.95,21.2,0.5636837121212122,80.0,29.0,"hohe Armut, Angebot ok"
+08100418,Hertzbergplatz,Neukölln,994,26.634,265.0,4.0,5.43,170.0,1.0,6.8,9.0,0.57,6.3,0.7395833333333333,80.0,29.0,"wenig Angebot, geringe Armut"
+05300839,Rohrdamm,Spandau,1360,28.479,387.0,3.0,2.39,190.0,0.0,4.8,5.0,0.59,170.2,0.6983901515151516,80.0,29.0,"wenig Angebot, geringe Armut"
+05100316,Carl-Schurz-Straße,Spandau,1435,37.247,534.0,16.0,4.74,70.0,1.0,3.8,8.0,0.77,82.7,0.6119791666666667,80.0,29.0,"hohe Armut, Angebot ok"
+05100317,Freiheit,Spandau,914,44.168,404.0,2.0,5.32,730.0,0.0,2.0,3.0,0.55,217.1,0.5710227272727273,80.0,29.0,"hohe Armut, Angebot ok"
+11401032,Rosenfelder Ring,Lichtenberg,725,26.551,192.0,2.0,3.79,50.0,0.0,5.2,1.0,0.78,26.8,0.7554450757575757,80.0,29.0,"wenig Angebot, geringe Armut"
+05100103,Mertensstraße,Spandau,1305,28.167,368.0,1.0,2.93,140.0,0.0,10.6,2.0,0.43,57.6,0.703125,80.0,29.0,"wenig Angebot, geringe Armut"
+04100102,Paul-Hertz-Siedlung,Charlottenburg-Wilmersdorf,1229,45.631,561.0,1.0,1.66,340.0,2.0,17.5,3.0,0.42,185.8,0.5589488636363635,79.0,36.0,"hohe Armut, Angebot ok"
+04501042,Breitscheidplatz,Charlottenburg-Wilmersdorf,392,23.918,94.0,0.0,2.03,530.0,0.0,0.0,2.0,0.65,124.2,0.7514204545454546,78.0,37.0,"wenig Angebot, geringe Armut"
+01300730,Drontheimer Straße,Mitte,1249,60.594,757.0,8.0,5.58,70.0,1.0,11.3,7.0,0.93,16.4,0.532907196969697,78.0,37.0,"hohe Armut, Angebot ok"
+08200622,Jahnstraße,Neukölln,929,54.849,510.0,3.0,3.81,250.0,0.0,9.9,5.0,1.15,31.5,0.5400094696969697,78.0,37.0,"hohe Armut, Angebot ok"
+05200633,Graetschelsteig,Spandau,307,31.629,97.0,1.0,3.89,290.0,0.0,0.0,0.0,0.89,90.3,0.6290246212121213,78.0,37.0,hohe Armut + wenig Angebot
+11200410,Malchower Weg,Lichtenberg,1982,27.986,555.0,2.0,3.12,380.0,1.0,5.8,6.0,0.7,99.4,0.6728219696969696,78.0,37.0,"wenig Angebot, geringe Armut"
+06200316,Belßstraße,Steglitz-Zehlendorf,703,29.517,208.0,4.0,3.98,220.0,2.0,7.9,3.0,0.58,73.4,0.6564867424242424,78.0,37.0,"wenig Angebot, geringe Armut"
+10200417,Zossener Straße,Marzahn-Hellersdorf,1624,37.337,606.0,3.0,2.86,80.0,2.0,16.9,5.0,0.59,83.5,0.5802556818181818,77.0,43.0,"hohe Armut, Angebot ok"
+11200411,Hauptstraße,Lichtenberg,885,27.703,245.0,1.0,1.39,660.0,1.0,5.5,4.0,0.84,109.7,0.6673768939393939,77.0,43.0,"wenig Angebot, geringe Armut"
+07400928,Germaniagarten,Tempelhof-Schöneberg,524,49.138,257.0,3.0,7.1,110.0,1.0,3.2,2.0,0.61,112.5,0.5383522727272727,77.0,43.0,"hohe Armut, Angebot ok"
+12100101,Letteplatz,Reinickendorf,1619,40.523,656.0,6.0,6.23,20.0,2.0,12.1,2.0,0.67,22.6,0.5643939393939394,77.0,43.0,"hohe Armut, Angebot ok"
+07400927,Rathaus Tempelhof,Tempelhof-Schöneberg,1440,32.385,466.0,5.0,2.28,220.0,0.0,8.2,8.0,0.7,203.5,0.6131628787878788,77.0,43.0,"hohe Armut, Angebot ok"
+05100313,Eiswerder,Spandau,1251,28.371,355.0,3.0,4.45,270.0,1.0,8.9,3.0,0.57,60.7,0.6418087121212122,76.0,48.0,"wenig Angebot, geringe Armut"
+08401140,Vogelviertel Nord,Neukölln,384,18.984,73.0,1.0,3.36,120.0,0.0,0.0,2.0,0.68,18.5,0.8626893939393939,76.0,48.0,"wenig Angebot, geringe Armut"
+05100210,Germersheimer Platz,Spandau,1022,33.426,342.0,3.0,4.05,260.0,1.0,10.0,3.0,0.76,57.2,0.603219696969697,76.0,48.0,"hohe Armut, Angebot ok"
+11300721,Herzbergstraße,Lichtenberg,897,31.508,283.0,1.0,3.13,540.0,0.0,6.2,3.0,0.88,90.7,0.6138731060606061,76.0,48.0,hohe Armut + wenig Angebot
+07601544,John-Locke-Straße,Tempelhof-Schöneberg,1587,24.872,395.0,2.0,3.4,200.0,0.0,11.3,6.0,0.8,19.5,0.6934185606060607,76.0,48.0,"wenig Angebot, geringe Armut"
+07501032,Imbrosweg,Tempelhof-Schöneberg,1009,20.872,211.0,1.0,2.62,360.0,1.0,2.8,4.0,0.54,145.1,0.7275094696969697,75.0,53.0,"wenig Angebot, geringe Armut"
+08100419,Treptower Straße Nord,Neukölln,1232,55.455,683.0,3.0,6.88,130.0,1.0,18.8,4.0,0.65,19.3,0.4959753787878788,75.0,53.0,"hohe Armut, Angebot ok"
+07601547,Horstwalder Straße,Tempelhof-Schöneberg,598,19.562,117.0,3.0,4.21,290.0,0.0,6.7,2.0,0.46,15.9,0.8001893939393938,75.0,53.0,"wenig Angebot, geringe Armut"
+05100102,Am Forstacker,Spandau,489,27.273,133.0,1.0,2.18,240.0,0.0,7.0,0.0,0.91,75.3,0.6413352272727273,75.0,53.0,"wenig Angebot, geringe Armut"
+12200413,Tegel Süd,Reinickendorf,1067,34.656,370.0,2.0,2.4,630.0,3.0,36.0,4.0,0.56,67.9,0.5823863636363636,75.0,53.0,"hohe Armut, Angebot ok"
+09200819,Köllnische Vorstadt,Treptow-Köpenick,1290,26.728,345.0,1.0,3.22,410.0,1.0,11.2,7.0,0.82,33.7,0.6553030303030303,75.0,53.0,"wenig Angebot, geringe Armut"
+05100314,Kurstraße,Spandau,1165,50.95,594.0,4.0,5.27,100.0,1.0,10.7,8.0,0.84,52.7,0.506155303030303,75.0,53.0,"hohe Armut, Angebot ok"
+04501044,Ludwigkirchplatz,Charlottenburg-Wilmersdorf,557,19.931,111.0,2.0,4.68,90.0,1.0,5.4,5.0,0.58,18.6,0.7746212121212122,75.0,53.0,"wenig Angebot, geringe Armut"
+11400929,Weitlingkiez,Lichtenberg,2255,19.157,432.0,6.0,3.29,70.0,1.0,7.2,11.0,0.65,21.6,0.796875,75.0,53.0,"wenig Angebot, geringe Armut"
+12500930,Wittenau Süd,Reinickendorf,1171,24.452,286.0,1.0,5.02,420.0,0.0,0.0,4.0,0.48,72.9,0.6903409090909091,75.0,53.0,"wenig Angebot, geringe Armut"
+08200832,Buckow Mitte,Neukölln,2146,28.922,621.0,4.0,3.91,410.0,1.0,3.9,8.0,0.89,79.3,0.6126893939393939,74.0,63.0,unauffällig
+10100103,Wittenberger Straße,Marzahn-Hellersdorf,1217,33.226,404.0,3.0,2.64,180.0,2.0,7.8,2.0,0.84,145.4,0.5890151515151515,74.0,63.0,"hohe Armut, Angebot ok"
+08100520,Weiße Siedlung,Neukölln,1113,57.609,641.0,0.0,6.16,660.0,1.0,10.3,1.0,0.91,28.7,0.4921875,74.0,63.0,"hohe Armut, Angebot ok"
+09200717,Dörpfeldstraße Ost,Treptow-Köpenick,1250,24.287,304.0,5.0,4.68,160.0,1.0,7.1,2.0,0.84,20.0,0.670217803030303,74.0,63.0,"wenig Angebot, geringe Armut"
+05300735,Haveleck,Spandau,1051,26.989,284.0,3.0,4.39,30.0,0.0,6.7,2.0,0.55,114.0,0.6197916666666667,73.0,67.0,"wenig Angebot, geringe Armut"
+08300934,Gropiusstadt Nord-West,Neukölln,1941,36.601,710.0,2.0,3.61,300.0,1.0,18.7,5.0,0.72,54.9,0.5527935606060606,73.0,67.0,"hohe Armut, Angebot ok"
+11400931,Massower Straße,Lichtenberg,796,20.368,162.0,3.0,2.84,200.0,1.0,5.6,2.0,0.81,56.9,0.7173295454545454,73.0,67.0,"wenig Angebot, geringe Armut"
+10200423,Böhlener Straße,Marzahn-Hellersdorf,1077,38.482,414.0,3.0,1.51,690.0,0.0,10.3,5.0,0.88,158.2,0.546875,73.0,67.0,"hohe Armut, Angebot ok"
+12601133,Treuenbrietzener Straße,Reinickendorf,2049,42.244,866.0,0.0,4.39,510.0,0.0,26.7,1.0,0.53,58.8,0.5142045454545454,73.0,67.0,"hohe Armut, Angebot ok"
+05100315,Ackerstraße,Spandau,1143,36.172,413.0,2.0,5.0,230.0,2.0,9.6,6.0,0.81,50.1,0.5568181818181819,73.0,67.0,"hohe Armut, Angebot ok"
+08401139,Vogelviertel Süd,Neukölln,508,23.667,120.0,0.0,2.77,600.0,0.0,15.6,1.0,0.58,46.0,0.6633522727272727,73.0,67.0,"wenig Angebot, geringe Armut"
+10200524,Adele-Sandrock-Straße,Marzahn-Hellersdorf,2051,32.665,670.0,3.0,2.47,140.0,1.0,9.2,5.0,0.89,96.6,0.5809659090909091,73.0,67.0,"hohe Armut, Angebot ok"
+09200510,Helmholtz-Kiez,Treptow-Köpenick,1034,38.531,398.0,3.0,5.45,590.0,1.0,7.9,2.0,0.57,123.6,0.5324337121212122,72.0,75.0,"hohe Armut, Angebot ok"
+04501041,George-Grosz-Platz,Charlottenburg-Wilmersdorf,524,15.884,83.0,2.0,3.91,300.0,0.0,0.0,5.0,0.62,7.8,0.8695549242424243,72.0,75.0,"wenig Angebot, geringe Armut"
+08301036,Gropiusstadt Mitte,Neukölln,1278,37.16,475.0,4.0,4.43,300.0,4.0,19.0,3.0,0.73,33.0,0.5442708333333333,72.0,75.0,"hohe Armut, Angebot ok"
+01300834,Brunnenstraße,Mitte,2457,43.812,1076.0,5.0,4.38,50.0,1.0,11.6,13.0,0.98,52.9,0.49952651515151514,72.0,75.0,"hohe Armut, Angebot ok"
+09200716,Dörpfeldstraße West,Treptow-Köpenick,1029,23.371,240.0,2.0,4.99,40.0,0.0,0.0,7.0,1.03,18.9,0.6550662878787878,72.0,75.0,"wenig Angebot, geringe Armut"
+09300922,Kosmos Viertel,Treptow-Köpenick,1098,49.379,542.0,4.0,1.57,10.0,2.0,34.7,5.0,0.77,161.5,0.47017045454545453,71.0,80.0,"hohe Armut, Angebot ok"
+02100102,Mehringplatz,Friedrichshain-Kreuzberg,1202,45.744,550.0,5.0,4.53,150.0,1.0,17.3,10.0,1.01,26.0,0.4756155303030303,71.0,80.0,"hohe Armut, Angebot ok"
+12601236,Schorfheidestraße,Reinickendorf,415,17.895,74.0,1.0,2.25,340.0,0.0,11.7,4.0,0.81,15.9,0.7317708333333333,71.0,80.0,"wenig Angebot, geringe Armut"
+01401044,Uferstraße,Mitte,1345,55.563,747.0,3.0,4.7,170.0,2.0,13.0,8.0,1.18,23.6,0.46709280303030304,71.0,80.0,"hohe Armut, Angebot ok"
+07100101,Wittenbergplatz,Tempelhof-Schöneberg,899,19.735,177.0,3.0,3.48,310.0,0.0,1.8,9.0,0.94,50.1,0.6901041666666667,71.0,80.0,"wenig Angebot, geringe Armut"
+05200632,Tiefwerder,Spandau,465,40.901,190.0,1.0,3.08,420.0,1.0,13.4,1.0,0.74,207.1,0.5071022727272727,71.0,80.0,"hohe Armut, Angebot ok"
+04200204,Angerburger Allee,Charlottenburg-Wilmersdorf,439,15.842,70.0,0.0,0.0,1560.0,0.0,0.0,1.0,0.17,96.3,0.8158143939393939,71.0,80.0,"wenig Angebot, geringe Armut"
+04501045,Schaperstraße,Charlottenburg-Wilmersdorf,940,14.958,141.0,3.0,3.64,80.0,1.0,4.4,4.0,0.66,5.3,0.8551136363636362,71.0,80.0,"wenig Angebot, geringe Armut"
+05200629,Borkumer Straße,Spandau,1161,35.35,410.0,5.0,5.58,110.0,0.0,2.0,6.0,0.88,77.3,0.5442708333333334,71.0,80.0,"hohe Armut, Angebot ok"
+07300619,Grazer Platz,Tempelhof-Schöneberg,1617,22.957,371.0,6.0,3.66,30.0,4.0,8.7,8.0,0.81,60.3,0.6316287878787878,70.0,89.0,"wenig Angebot, geringe Armut"
+04100101,Jungfernheide/Plötzensee,Charlottenburg-Wilmersdorf,1401,33.874,475.0,4.0,2.61,1070.0,2.0,10.9,5.0,0.69,378.5,0.543560606060606,70.0,89.0,"hohe Armut, Angebot ok"
+01300836,Humboldthain Nordwest,Mitte,2050,49.282,1010.0,16.0,4.23,100.0,2.0,14.2,11.0,1.02,55.7,0.45975378787878785,70.0,89.0,"hohe Armut, Angebot ok"
+07601545,Nahariyastraße,Tempelhof-Schöneberg,1380,45.643,630.0,1.0,3.8,270.0,2.0,14.7,12.0,1.24,29.3,0.47159090909090906,70.0,89.0,"hohe Armut, Angebot ok"
+05300736,Zitadellenweg,Spandau,992,31.07,308.0,5.0,3.94,160.0,2.0,12.4,3.0,0.6,84.6,0.5741003787878787,70.0,89.0,"hohe Armut, Angebot ok"
+09301024,Falkenberg,Treptow-Köpenick,754,17.772,134.0,3.0,4.71,60.0,0.0,0.0,4.0,0.44,71.9,0.7173295454545454,70.0,89.0,"wenig Angebot, geringe Armut"
+11200513,Große-Leege-Straße,Lichtenberg,1523,26.368,402.0,3.0,3.86,170.0,0.0,6.7,4.0,1.13,31.2,0.5970643939393939,69.0,95.0,unauffällig
+11100309,Mühlengrund,Lichtenberg,874,26.417,231.0,4.0,4.34,260.0,1.0,8.0,4.0,0.83,56.8,0.5996685606060606,69.0,95.0,unauffällig
+07200308,Volkspark (Rudolph-Wilde-Park),Tempelhof-Schöneberg,1349,24.73,334.0,1.0,4.71,200.0,1.0,9.8,9.0,0.76,36.5,0.6119791666666667,69.0,95.0,unauffällig
+06100102,Schloßstraße,Steglitz-Zehlendorf,1159,15.188,176.0,1.0,4.2,270.0,1.0,5.3,8.0,0.75,17.7,0.7646780303030303,69.0,95.0,"wenig Angebot, geringe Armut"
+07100102,Kalckreuthstraße,Tempelhof-Schöneberg,913,36.906,337.0,4.0,5.98,60.0,1.0,13.8,4.0,0.84,15.8,0.5182291666666666,69.0,95.0,"hohe Armut, Angebot ok"
+11200514,Landsberger Allee,Lichtenberg,2729,27.093,739.0,7.0,4.28,210.0,3.0,6.8,5.0,0.99,50.1,0.5830965909090909,68.0,100.0,unauffällig
+02500831,Wismarplatz,Friedrichshain-Kreuzberg,902,16.667,150.0,2.0,3.83,10.0,0.0,7.2,9.0,0.94,9.0,0.7066761363636364,68.0,100.0,"wenig Angebot, geringe Armut"
+09100407,Johannisthal West,Treptow-Köpenick,1086,19.417,211.0,7.0,3.16,90.0,0.0,8.2,5.0,0.86,49.3,0.6538825757575757,68.0,100.0,"wenig Angebot, geringe Armut"
+03400830,Kissingenviertel,Pankow,1081,16.695,180.0,1.0,3.46,120.0,0.0,9.8,2.0,0.91,2.9,0.7009943181818181,68.0,100.0,"wenig Angebot, geringe Armut"
+07501031,Eisenacher Straße,Tempelhof-Schöneberg,1013,21.756,220.0,4.0,2.35,290.0,1.0,10.7,3.0,0.86,59.1,0.6205018939393939,68.0,100.0,"wenig Angebot, geringe Armut"
+08401241,Blumenviertel,Neukölln,1220,13.243,162.0,1.0,2.11,0.0,0.0,5.4,3.0,0.7,16.0,0.8619791666666665,68.0,100.0,"wenig Angebot, geringe Armut"
+09200614,Oberspree,Treptow-Köpenick,556,18.091,101.0,3.0,4.51,90.0,0.0,6.0,6.0,0.77,34.3,0.6872632575757576,68.0,100.0,"wenig Angebot, geringe Armut"
+01400940,Schillerpark,Mitte,1111,32.03,356.0,8.0,5.18,190.0,1.0,8.2,3.0,0.8,72.1,0.5333806818181819,67.0,107.0,"hohe Armut, Angebot ok"
+11300616,Hohenschönhauser Straße,Lichtenberg,715,40.756,291.0,4.0,5.22,140.0,1.0,5.7,3.0,0.98,109.0,0.46590909090909094,67.0,107.0,"hohe Armut, Angebot ok"
+03601139,Norweger Viertel,Pankow,503,12.668,64.0,0.0,3.18,200.0,0.0,6.1,5.0,0.71,12.1,0.8222064393939393,67.0,107.0,"wenig Angebot, geringe Armut"
+07601442,Kettinger Straße,Tempelhof-Schöneberg,1425,14.615,208.0,4.0,2.33,280.0,2.0,6.7,6.0,1.01,14.4,0.7407670454545454,67.0,107.0,"wenig Angebot, geringe Armut"
+05100207,An der Tränke,Spandau,271,13.806,37.0,1.0,2.51,400.0,0.0,0.0,0.0,0.31,158.8,0.7552083333333334,67.0,107.0,"wenig Angebot, geringe Armut"
+01200627,Zillesiedlung,Mitte,617,43.73,270.0,0.0,3.05,200.0,0.0,18.8,0.0,0.88,93.6,0.45691287878787884,67.0,107.0,"hohe Armut, Angebot ok"
+12500825,Borsigwalde,Reinickendorf,855,24.877,213.0,4.0,8.74,30.0,1.0,3.4,4.0,0.48,66.7,0.5911458333333333,67.0,107.0,unauffällig
+06100209,Feuerbachstraße,Steglitz-Zehlendorf,1089,12.038,131.0,7.0,3.02,150.0,1.0,6.6,4.0,0.66,8.5,0.8449337121212122,66.0,114.0,"wenig Angebot, geringe Armut"
+01300835,Humboldthain Süd,Mitte,1385,38.076,527.0,8.0,4.18,150.0,3.0,13.2,10.0,1.07,49.4,0.4723011363636364,66.0,114.0,"hohe Armut, Angebot ok"
+05200630,Wilhelmstadt West,Spandau,1319,29.173,385.0,6.0,4.21,90.0,0.0,7.3,13.0,0.89,89.0,0.5433238636363636,66.0,114.0,unauffällig
+01200517,Huttenkiez,Mitte,418,41.485,173.0,5.0,5.95,140.0,1.0,15.0,4.0,0.85,38.2,0.4462594696969697,66.0,114.0,"hohe Armut, Angebot ok"
+09300923,Kölner Viertel,Treptow-Köpenick,2115,29.105,616.0,9.0,3.15,100.0,3.0,24.9,4.0,0.71,57.8,0.5437973484848485,66.0,114.0,unauffällig
+07501133,Fritz-Werner-Straße,Tempelhof-Schöneberg,1044,25.469,266.0,1.0,4.03,270.0,0.0,5.2,6.0,1.2,38.1,0.5795454545454546,66.0,114.0,unauffällig
+10100208,Bürgerpark,Marzahn-Hellersdorf,1334,31.15,416.0,5.0,2.16,30.0,1.0,15.2,4.0,1.0,64.1,0.5286458333333333,66.0,114.0,"hohe Armut, Angebot ok"
+12601134,Märkisches Zentrum,Reinickendorf,2830,44.775,1267.0,6.0,5.22,80.0,4.0,17.7,10.0,0.93,33.4,0.43868371212121215,66.0,114.0,"hohe Armut, Angebot ok"
+09100306,Späthsfelde,Treptow-Köpenick,502,11.813,59.0,1.0,0.85,990.0,0.0,2.5,0.0,0.27,54.9,0.856060606060606,66.0,114.0,"wenig Angebot, geringe Armut"
+10200418,Kyritzer Straße,Marzahn-Hellersdorf,1204,28.862,347.0,3.0,3.69,300.0,0.0,12.5,2.0,0.65,147.2,0.5383522727272728,65.0,123.0,unauffällig
+04300624,Savignyplatz,Charlottenburg-Wilmersdorf,849,12.233,104.0,4.0,4.47,80.0,0.0,5.4,5.0,0.64,4.5,0.803030303030303,65.0,123.0,"wenig Angebot, geringe Armut"
+05100105,Amorbacher Weg,Spandau,906,14.203,129.0,2.0,4.35,500.0,0.0,7.9,3.0,0.51,38.2,0.7121212121212122,65.0,123.0,"wenig Angebot, geringe Armut"
+08100415,Ganghoferstraße,Neukölln,743,36.129,268.0,2.0,6.45,110.0,2.0,17.1,7.0,0.84,11.7,0.4798768939393939,65.0,123.0,"hohe Armut, Angebot ok"
+05100206,Griesingerstraße,Spandau,577,39.41,227.0,0.0,9.36,590.0,0.0,7.1,1.0,0.69,131.5,0.43986742424242425,64.0,127.0,"hohe Armut, Angebot ok"
+07200412,Schöneberger Linse,Tempelhof-Schöneberg,498,18.067,90.0,2.0,4.05,230.0,1.0,8.9,4.0,0.9,29.7,0.623816287878788,64.0,127.0,"wenig Angebot, geringe Armut"
+07300517,Perelsplatz,Tempelhof-Schöneberg,1459,15.489,226.0,3.0,3.31,80.0,2.0,8.1,17.0,1.04,19.4,0.6602746212121211,64.0,127.0,"wenig Angebot, geringe Armut"
+02500833,Boxhagener Platz,Friedrichshain-Kreuzberg,1003,13.641,137.0,5.0,3.69,40.0,0.0,14.2,2.0,0.69,11.5,0.6986268939393939,64.0,127.0,"wenig Angebot, geringe Armut"
+07601339,Tirschenreuther Ring West,Tempelhof-Schöneberg,869,37.584,327.0,0.0,8.97,290.0,0.0,8.8,2.0,0.98,28.2,0.4597537878787879,64.0,127.0,"hohe Armut, Angebot ok"
+06200313,Lankwitz Kirche,Steglitz-Zehlendorf,904,19.006,172.0,3.0,3.45,200.0,1.0,3.8,5.0,1.07,58.2,0.6178977272727273,64.0,127.0,"wenig Angebot, geringe Armut"
+08300935,Gropiusstadt Süd-West,Neukölln,964,31.953,308.0,3.0,3.89,310.0,0.0,14.8,5.0,0.85,69.8,0.5023674242424243,64.0,127.0,"hohe Armut, Angebot ok"
+09401534,Altstadt Köpenick,Treptow-Köpenick,1153,26.64,307.0,7.0,3.73,250.0,1.0,4.3,8.0,1.22,66.3,0.5508996212121211,64.0,127.0,unauffällig
+07200410,Feurigstraße,Tempelhof-Schöneberg,794,34.563,274.0,3.0,6.1,180.0,0.0,7.6,6.0,1.18,21.5,0.47916666666666663,64.0,127.0,"hohe Armut, Angebot ok"
+04501148,Brabanter Platz,Charlottenburg-Wilmersdorf,590,26.841,158.0,1.0,5.73,230.0,1.0,6.4,4.0,1.01,27.1,0.546875,64.0,127.0,unauffällig
+10100206,Wuhletalstraße,Marzahn-Hellersdorf,1798,31.584,568.0,4.0,2.22,50.0,1.0,11.6,5.0,0.97,159.2,0.49266098484848486,63.0,137.0,"hohe Armut, Angebot ok"
+12500926,Wittenau Mitte,Reinickendorf,518,25.451,132.0,4.0,3.71,190.0,1.0,1.3,6.0,1.19,84.2,0.5471117424242424,63.0,137.0,unauffällig
+10200628,Neue Grottkauer Straße,Marzahn-Hellersdorf,1303,39.557,515.0,2.0,4.58,270.0,2.0,14.5,5.0,0.95,70.9,0.43465909090909094,63.0,137.0,"hohe Armut, Angebot ok"
+01400942,Westliche Müllerstraße,Mitte,858,36.446,313.0,5.0,4.49,40.0,0.0,14.2,11.0,1.09,34.2,0.4647253787878788,63.0,137.0,"hohe Armut, Angebot ok"
+03601450,Volkspark Prenzlauer Berg,Pankow,1022,39.791,407.0,6.0,7.35,270.0,0.0,3.6,1.0,0.96,97.6,0.43560606060606066,63.0,137.0,"hohe Armut, Angebot ok"
+04300623,Karl-August-Platz,Charlottenburg-Wilmersdorf,1211,15.84,192.0,4.0,4.97,110.0,1.0,11.3,7.0,0.76,6.6,0.6432291666666666,63.0,137.0,"wenig Angebot, geringe Armut"
+06200315,Gallwitzallee,Steglitz-Zehlendorf,1002,17.574,176.0,2.0,2.61,350.0,0.0,7.2,4.0,1.03,57.3,0.618844696969697,63.0,137.0,"wenig Angebot, geringe Armut"
+08100314,Donaustraße,Neukölln,820,39.514,324.0,0.0,5.06,170.0,2.0,11.4,3.0,1.2,31.2,0.43607954545454547,63.0,137.0,"hohe Armut, Angebot ok"
+12200412,Waldidyll/Flughafensee,Reinickendorf,855,19.064,163.0,2.0,2.52,490.0,0.0,14.9,1.0,0.5,97.1,0.609375,63.0,137.0,unauffällig
+04200310,Fürstenplatz,Charlottenburg-Wilmersdorf,855,11.098,95.0,3.0,3.03,250.0,0.0,4.5,4.0,0.82,23.8,0.7871685606060607,63.0,137.0,"wenig Angebot, geringe Armut"
+04501149,Nikolsburger Platz,Charlottenburg-Wilmersdorf,1138,16.415,187.0,4.0,5.55,150.0,1.0,4.6,8.0,0.88,19.9,0.6429924242424243,63.0,137.0,"wenig Angebot, geringe Armut"
+04500939,Eisenzahnstraße,Charlottenburg-Wilmersdorf,772,15.776,122.0,2.0,4.06,220.0,2.0,10.1,6.0,0.86,16.8,0.6498579545454546,63.0,137.0,"wenig Angebot, geringe Armut"
+01200625,Lübecker Straße,Mitte,859,36.985,318.0,1.0,4.62,170.0,0.0,24.2,7.0,0.85,50.3,0.44105113636363635,62.0,149.0,"hohe Armut, Angebot ok"
+04400830,Forckenbeckstraße,Charlottenburg-Wilmersdorf,1300,15.154,197.0,3.0,3.83,280.0,0.0,14.4,4.0,0.63,29.8,0.6524621212121212,62.0,149.0,"wenig Angebot, geringe Armut"
+10100104,Golliner Straße,Marzahn-Hellersdorf,1300,35.223,458.0,6.0,2.76,300.0,0.0,10.3,5.0,1.01,250.2,0.456439393939394,62.0,149.0,"hohe Armut, Angebot ok"
+10100101,Marzahn West,Marzahn-Hellersdorf,935,30.876,289.0,7.0,2.87,230.0,2.0,15.8,2.0,0.81,156.5,0.4865056818181818,62.0,149.0,"hohe Armut, Angebot ok"
+01401046,Nordufer,Mitte,900,31.463,283.0,6.0,5.36,60.0,0.0,13.7,3.0,0.98,20.1,0.4921875,62.0,149.0,"hohe Armut, Angebot ok"
+01100101,Stülerstraße,Mitte,334,16.033,54.0,0.0,3.71,370.0,0.0,0.0,2.0,0.66,441.4,0.6361268939393939,62.0,149.0,"wenig Angebot, geringe Armut"
+07601236,Marienfelder Allee Nordwest,Tempelhof-Schöneberg,1636,40.975,670.0,3.0,6.17,160.0,0.0,11.6,8.0,1.05,36.1,0.41548295454545453,62.0,149.0,"hohe Armut, Angebot ok"
+06200311,Alt-Lankwitz,Steglitz-Zehlendorf,558,11.092,62.0,2.0,4.1,120.0,0.0,0.0,0.0,0.63,55.6,0.7521306818181819,62.0,149.0,"wenig Angebot, geringe Armut"
+04400726,Bismarckallee,Charlottenburg-Wilmersdorf,716,14.21,102.0,3.0,4.98,440.0,0.0,5.1,3.0,0.73,43.7,0.6619318181818181,62.0,149.0,"wenig Angebot, geringe Armut"
+08200833,Buckow Ost,Neukölln,1440,34.32,494.0,1.0,4.34,520.0,3.0,9.6,4.0,1.21,51.9,0.46614583333333337,62.0,149.0,"hohe Armut, Angebot ok"
+05200528,Weinmeisterhornweg,Spandau,1065,22.889,244.0,1.0,2.12,930.0,0.0,8.0,2.0,1.01,120.3,0.5551609848484849,62.0,149.0,unauffällig
+04300517,Tegeler Weg,Charlottenburg-Wilmersdorf,860,22.173,191.0,4.0,3.63,230.0,1.0,3.5,9.0,0.9,211.6,0.5598958333333334,62.0,149.0,unauffällig
+10100207,Ahrensfelder Berge,Marzahn-Hellersdorf,1152,31.417,362.0,7.0,3.75,40.0,1.0,8.4,2.0,0.95,213.3,0.4718276515151515,61.0,161.0,"hohe Armut, Angebot ok"
+10200421,Helle Mitte,Marzahn-Hellersdorf,275,18.081,50.0,0.0,3.14,280.0,0.0,12.3,1.0,0.87,44.3,0.6013257575757576,61.0,161.0,unauffällig
+09401329,Kietzer Feld/Nachtheide,Treptow-Köpenick,1688,11.076,187.0,1.0,3.81,1880.0,1.0,3.5,6.0,0.81,40.3,0.728219696969697,61.0,161.0,"wenig Angebot, geringe Armut"
+08200831,Buckow West,Neukölln,990,17.245,171.0,5.0,4.86,200.0,0.0,0.0,5.0,0.97,52.3,0.6096117424242424,61.0,161.0,unauffällig
+07501029,Ringstraße,Tempelhof-Schöneberg,1227,26.801,329.0,4.0,6.18,40.0,0.0,10.0,6.0,0.87,24.1,0.5208333333333333,61.0,161.0,unauffällig
+07601548,Wittelsbacherstraße,Tempelhof-Schöneberg,429,9.908,43.0,1.0,2.46,320.0,0.0,7.4,1.0,0.67,13.9,0.8328598484848484,61.0,161.0,"wenig Angebot, geringe Armut"
+07400823,Wittekindstraße,Tempelhof-Schöneberg,1193,26.473,316.0,0.0,4.63,340.0,0.0,16.4,5.0,0.8,37.1,0.5295928030303031,61.0,161.0,unauffällig
+04400727,Flinsberger Platz,Charlottenburg-Wilmersdorf,870,12.221,106.0,3.0,5.08,140.0,1.0,4.4,5.0,0.64,29.0,0.7156723484848484,61.0,161.0,"wenig Angebot, geringe Armut"
+05100101,Hakenfelde Nord,Spandau,729,11.869,87.0,5.0,2.42,1910.0,2.0,6.3,7.0,0.58,96.5,0.7201704545454546,61.0,161.0,"wenig Angebot, geringe Armut"
+01200624,Heidestraße,Mitte,1157,15.581,180.0,3.0,4.47,390.0,0.0,6.9,6.0,0.63,80.4,0.6276041666666667,61.0,161.0,"wenig Angebot, geringe Armut"
+01200518,Beusselkiez,Mitte,746,38.537,287.0,3.0,7.47,70.0,2.0,12.7,6.0,1.09,13.0,0.42234848484848486,61.0,161.0,"hohe Armut, Angebot ok"
+01200519,Emdener Straße,Mitte,958,31.609,303.0,6.0,5.68,80.0,0.0,19.5,10.0,0.84,17.1,0.47135416666666663,61.0,161.0,"hohe Armut, Angebot ok"
+01401045,Schwedenstraße,Mitte,803,46.117,370.0,3.0,5.62,210.0,0.0,16.8,6.0,1.2,22.2,0.37618371212121215,60.0,173.0,"hohe Armut, Angebot ok"
+02100103,Am Berlin Museum,Friedrichshain-Kreuzberg,734,43.066,316.0,2.0,4.75,160.0,1.0,18.2,2.0,1.15,32.2,0.3913352272727273,60.0,173.0,"hohe Armut, Angebot ok"
+08200727,Parchimer Allee Süd,Neukölln,906,27.755,251.0,7.0,5.58,60.0,0.0,4.7,6.0,0.84,143.4,0.4936079545454545,60.0,173.0,unauffällig
+01401047,Sparrplatz,Mitte,872,42.572,371.0,3.0,5.73,70.0,3.0,17.9,14.0,1.05,25.0,0.39086174242424243,60.0,173.0,"hohe Armut, Angebot ok"
+08100312,Weichselplatz,Neukölln,1321,26.833,354.0,5.0,4.66,100.0,1.0,13.9,14.0,1.1,11.8,0.5116003787878788,60.0,173.0,unauffällig
+04501152,Prager Platz,Charlottenburg-Wilmersdorf,649,10.03,65.0,2.0,5.51,130.0,0.0,3.0,8.0,0.73,12.2,0.7272727272727273,59.0,178.0,"wenig Angebot, geringe Armut"
+03300516,Heinersdorf,Pankow,1777,9.994,178.0,3.0,3.12,270.0,1.0,0.9,4.0,0.89,40.3,0.7353219696969697,59.0,178.0,"wenig Angebot, geringe Armut"
+10100210,Marzahner Promenade,Marzahn-Hellersdorf,1529,33.489,512.0,6.0,4.33,120.0,1.0,19.5,6.0,0.82,77.3,0.43892045454545453,59.0,178.0,"hohe Armut, Angebot ok"
+04500937,Halensee,Charlottenburg-Wilmersdorf,713,10.084,72.0,1.0,4.71,20.0,0.0,0.0,2.0,0.8,26.0,0.7353219696969696,59.0,178.0,"wenig Angebot, geringe Armut"
+04501153,Babelsberger Straße,Charlottenburg-Wilmersdorf,827,13.504,112.0,4.0,5.08,100.0,0.0,0.0,10.0,0.95,32.1,0.6410984848484848,59.0,178.0,"wenig Angebot, geringe Armut"
+12100206,Humboldtstraße,Reinickendorf,557,25.263,141.0,6.0,10.19,60.0,0.0,5.4,1.0,0.72,70.1,0.5132575757575757,59.0,178.0,unauffällig
+08401243,Alt-Rudow,Neukölln,1488,23.686,352.0,5.0,4.84,270.0,1.0,4.8,7.0,0.96,85.8,0.5262784090909091,59.0,178.0,unauffällig
+08100208,Körnerpark,Neukölln,1351,38.062,514.0,4.0,5.56,120.0,2.0,12.5,14.0,1.22,27.2,0.40625,59.0,178.0,"hohe Armut, Angebot ok"
+08100207,Rollberg,Neukölln,1084,46.673,506.0,2.0,5.81,80.0,5.0,16.7,7.0,1.13,27.2,0.36576704545454547,59.0,178.0,"hohe Armut, Angebot ok"
+01400937,Afrikanische Straße,Mitte,1227,34.424,422.0,10.0,3.63,470.0,0.0,8.0,7.0,1.06,344.5,0.4330018939393939,59.0,178.0,"hohe Armut, Angebot ok"
+12100205,Teichstraße,Reinickendorf,2011,37.293,750.0,4.0,7.28,260.0,1.0,8.9,12.0,0.94,74.7,0.3993844696969697,58.0,188.0,"hohe Armut, Angebot ok"
+09200613,Bahnhof Schöneweide,Treptow-Köpenick,1547,27.46,425.0,6.0,3.67,530.0,2.0,14.1,10.0,1.05,58.1,0.47798295454545453,58.0,188.0,unauffällig
+11300725,Nibelungenviertel,Lichtenberg,1524,19.885,303.0,4.0,3.8,130.0,0.0,8.2,6.0,0.96,73.5,0.5516098484848485,58.0,188.0,unauffällig
+09301025,Alt-Bohnsdorf,Treptow-Köpenick,1656,11.262,186.0,3.0,3.01,160.0,1.0,12.9,5.0,0.46,58.2,0.6728219696969697,58.0,188.0,"wenig Angebot, geringe Armut"
+05100208,Im Spektefeld,Spandau,1933,40.653,786.0,8.0,7.22,210.0,2.0,10.2,8.0,0.77,153.7,0.37926136363636365,58.0,188.0,"hohe Armut, Angebot ok"
+12100102,Hausotterplatz,Reinickendorf,1383,43.593,603.0,5.0,7.76,220.0,1.0,19.2,6.0,0.63,78.1,0.36600378787878785,58.0,188.0,"hohe Armut, Angebot ok"
+01401048,Leopoldplatz,Mitte,952,40.874,389.0,6.0,5.13,60.0,1.0,16.3,13.0,1.09,43.3,0.38494318181818177,58.0,188.0,"hohe Armut, Angebot ok"
+12200414,TXL,Reinickendorf,230,10.8,25.0,1.0,3.35,780.0,0.0,0.0,1.0,0.48,328.9,0.6882102272727273,58.0,188.0,"wenig Angebot, geringe Armut"
+07300516,Odenwaldstraße,Tempelhof-Schöneberg,1006,7.033,71.0,5.0,3.78,160.0,0.0,5.9,8.0,0.68,7.7,0.8200757575757575,58.0,188.0,"wenig Angebot, geringe Armut"
+09301228,Schmöckwitz/Rauchfangswerder,Treptow-Köpenick,413,6.562,27.0,0.0,0.0,3090.0,0.0,0.0,2.0,0.34,5.4,0.9834280303030303,58.0,188.0,"wenig Angebot, geringe Armut"
+02100105,Prinzenstraße,Friedrichshain-Kreuzberg,1177,52.151,614.0,0.0,5.64,260.0,0.0,19.8,4.0,1.14,36.7,0.3255208333333333,57.0,198.0,"hohe Armut, Angebot ok"
+02100104,Moritzplatz,Friedrichshain-Kreuzberg,724,43.995,319.0,5.0,6.63,180.0,1.0,16.5,4.0,1.08,31.9,0.3506155303030303,57.0,198.0,"hohe Armut, Angebot ok"
+02100106,Wassertorplatz,Friedrichshain-Kreuzberg,573,52.396,300.0,4.0,5.43,80.0,2.0,22.3,2.0,1.2,30.5,0.3340435606060606,57.0,198.0,"hohe Armut, Angebot ok"
+01200623,Stephankiez,Mitte,1253,22.379,280.0,7.0,4.84,60.0,2.0,16.1,11.0,0.73,47.4,0.5194128787878787,57.0,198.0,unauffällig
+04501040,Hindemithplatz,Charlottenburg-Wilmersdorf,593,6.988,41.0,2.0,5.3,50.0,0.0,0.0,0.0,0.61,5.5,0.8004261363636364,57.0,198.0,"wenig Angebot, geringe Armut"
+09301126,Grünau,Treptow-Köpenick,1266,7.549,96.0,6.0,1.72,1830.0,0.0,9.5,7.0,0.61,38.4,0.7696496212121213,57.0,198.0,"wenig Angebot, geringe Armut"
+04501146,Barstraße,Charlottenburg-Wilmersdorf,616,20.701,128.0,4.0,5.2,200.0,0.0,8.9,3.0,0.95,36.7,0.5300662878787878,57.0,198.0,unauffällig
+09401432,Siedlung Kämmereiheide,Treptow-Köpenick,274,22.472,62.0,1.0,4.95,500.0,0.0,13.2,0.0,0.69,69.4,0.5125473484848485,57.0,198.0,unauffällig
+11501341,Karlshorst Süd,Lichtenberg,1975,10.636,210.0,7.0,3.45,160.0,0.0,0.8,14.0,0.61,167.7,0.6815814393939394,57.0,198.0,"wenig Angebot, geringe Armut"
+11300620,Fennpfuhl Ost,Lichtenberg,1496,25.377,380.0,2.0,4.75,220.0,1.0,8.1,6.0,1.11,50.6,0.48863636363636365,57.0,198.0,unauffällig
+02100101,Askanischer Platz,Friedrichshain-Kreuzberg,1026,38.478,395.0,6.0,5.61,160.0,0.0,9.3,7.0,1.13,78.2,0.3747632575757576,56.0,208.0,"hohe Armut, Angebot ok"
+02400623,Andreasviertel,Friedrichshain-Kreuzberg,1762,27.556,486.0,11.0,6.29,130.0,0.0,5.7,5.0,1.21,35.2,0.4599905303030303,56.0,208.0,unauffällig
+06200420,Lichterfelde Süd,Steglitz-Zehlendorf,867,17.61,153.0,3.0,2.8,360.0,1.0,14.9,3.0,0.96,45.0,0.5572916666666667,56.0,208.0,unauffällig
+06200421,Königsberger Straße,Steglitz-Zehlendorf,1004,13.434,135.0,2.0,3.48,330.0,1.0,9.5,6.0,0.83,68.0,0.6077178030303031,56.0,208.0,unauffällig
+01400939,Glasgower Straße,Mitte,723,39.873,288.0,1.0,4.21,210.0,2.0,10.9,16.0,1.39,86.8,0.36766098484848486,56.0,208.0,"hohe Armut, Angebot ok"
+11200515,Weiße Taube,Lichtenberg,895,6.562,59.0,1.0,1.76,150.0,0.0,5.5,4.0,0.75,40.2,0.7961647727272727,56.0,208.0,"wenig Angebot, geringe Armut"
+04300620,Spreestadt,Charlottenburg-Wilmersdorf,508,19.917,101.0,2.0,5.43,380.0,0.0,6.1,4.0,0.7,110.6,0.5400094696969697,56.0,208.0,unauffällig
+10100102,Rosenbecker Straße,Marzahn-Hellersdorf,605,33.168,201.0,2.0,3.06,160.0,1.0,17.8,4.0,1.03,92.5,0.41927083333333337,56.0,208.0,"hohe Armut, Angebot ok"
+09401433,Allende II,Treptow-Köpenick,400,15.502,62.0,4.0,3.74,430.0,1.0,11.2,2.0,0.79,62.3,0.5909090909090908,56.0,208.0,unauffällig
+08200624,Tempelhofer Weg,Neukölln,1156,39.374,455.0,5.0,4.76,180.0,0.0,11.2,6.0,1.31,70.7,0.3638731060606061,55.0,217.0,"hohe Armut, Angebot ok"
+06100208,Bergstraße,Steglitz-Zehlendorf,883,7.375,65.0,3.0,3.91,80.0,0.0,8.7,5.0,0.53,37.8,0.7223011363636364,55.0,217.0,"wenig Angebot, geringe Armut"
+07601546,Franziusweg,Tempelhof-Schöneberg,928,6.309,59.0,4.0,4.22,130.0,1.0,5.5,2.0,0.55,26.9,0.7781723484848485,55.0,217.0,"wenig Angebot, geringe Armut"
+07501135,Birnhornweg,Tempelhof-Schöneberg,275,7.447,20.0,1.0,2.5,200.0,0.0,0.0,2.0,1.47,6.0,0.7218276515151515,55.0,217.0,"wenig Angebot, geringe Armut"
+11400930,Zachertstraße,Lichtenberg,508,7.171,36.0,0.0,3.68,320.0,0.0,4.1,4.0,0.79,33.6,0.7521306818181818,55.0,217.0,"wenig Angebot, geringe Armut"
+09100305,Baumschulenweg Ost,Treptow-Köpenick,510,12.836,65.0,2.0,5.41,160.0,0.0,8.9,4.0,0.52,53.6,0.6086647727272727,55.0,217.0,unauffällig
+05100209,Westerwaldstraße,Spandau,1948,38.685,754.0,1.0,7.51,440.0,1.0,16.8,6.0,0.74,80.1,0.36126893939393934,55.0,217.0,"hohe Armut, Angebot ok"
+04300415,Lietzensee,Charlottenburg-Wilmersdorf,616,7.595,47.0,5.0,4.59,140.0,0.0,0.0,7.0,0.79,38.4,0.7180397727272727,55.0,217.0,"wenig Angebot, geringe Armut"
+01200522,Elberfelder Straße,Mitte,1189,10.233,122.0,7.0,3.9,100.0,1.0,7.1,11.0,0.83,47.2,0.6560132575757576,54.0,225.0,"wenig Angebot, geringe Armut"
+01400938,Kameruner Straße,Mitte,1004,33.333,335.0,8.0,4.4,90.0,2.0,7.6,12.0,1.16,186.4,0.3887310606060606,54.0,225.0,"hohe Armut, Angebot ok"
+07601340,Tirschenreuther Ring Ost,Tempelhof-Schöneberg,899,36.551,329.0,2.0,7.6,220.0,1.0,8.9,6.0,1.15,48.8,0.37476325757575757,54.0,225.0,"hohe Armut, Angebot ok"
+01401043,Antonstraße,Mitte,888,43.487,386.0,1.0,5.79,140.0,2.0,23.5,10.0,1.32,19.6,0.3153409090909091,54.0,225.0,"hohe Armut, Angebot ok"
+11100203,Falkenberg Ost,Lichtenberg,1679,35.861,602.0,5.0,4.56,80.0,1.0,23.7,4.0,0.67,203.6,0.38020833333333326,54.0,225.0,"hohe Armut, Angebot ok"
+11300723,Bornitzstraße,Lichtenberg,470,27.992,132.0,1.0,3.89,170.0,2.0,9.2,3.0,1.14,109.1,0.4327651515151515,54.0,225.0,unauffällig
+11400928,Nöldnerplatz,Lichtenberg,568,11.304,64.0,3.0,4.93,230.0,1.0,7.8,4.0,0.72,47.2,0.6195549242424243,54.0,225.0,"wenig Angebot, geringe Armut"
+11401135,Dolgenseestraße,Lichtenberg,1767,32.116,567.0,11.0,7.52,60.0,1.0,19.3,3.0,0.61,62.4,0.39938446969696967,54.0,225.0,"hohe Armut, Angebot ok"
+04300518,Kaiserin-Augusta-Allee,Charlottenburg-Wilmersdorf,968,20.852,202.0,4.0,5.65,340.0,0.0,5.7,10.0,0.84,104.6,0.49384469696969696,54.0,225.0,unauffällig
+09501838,Rahnsdorf,Treptow-Köpenick,1611,5.853,94.0,5.0,1.8,1060.0,1.0,3.9,9.0,0.67,51.2,0.8077651515151514,54.0,225.0,"wenig Angebot, geringe Armut"
+10100315,Bärenstein,Marzahn-Hellersdorf,1341,28.787,386.0,7.0,4.5,30.0,1.0,17.2,2.0,0.69,155.8,0.4258996212121212,54.0,225.0,unauffällig
+03500932,Bühringstraße,Pankow,1138,12.574,143.0,4.0,2.37,170.0,0.0,16.2,6.0,1.08,9.7,0.6025094696969696,54.0,225.0,unauffällig
+08100416,Alt-Rixdorf,Neukölln,856,25.977,222.0,5.0,6.04,80.0,1.0,15.7,7.0,0.94,16.7,0.46141098484848486,54.0,225.0,unauffällig
+09401431,Allende I,Treptow-Köpenick,877,22.057,193.0,1.0,5.35,300.0,0.0,2.2,2.0,1.17,60.0,0.4924242424242424,54.0,225.0,unauffällig
+06100206,Stadtpark,Steglitz-Zehlendorf,940,12.446,117.0,5.0,5.26,0.0,1.0,5.3,2.0,0.7,68.2,0.6117424242424243,54.0,225.0,unauffällig
+06100204,Munsterdamm,Steglitz-Zehlendorf,741,14.555,108.0,3.0,3.83,240.0,2.0,11.9,4.0,0.69,78.5,0.5750473484848485,54.0,225.0,unauffällig
+04400835,Rüdesheimer Platz,Charlottenburg-Wilmersdorf,1053,8.559,90.0,4.0,4.54,20.0,0.0,8.9,5.0,0.81,12.3,0.6806344696969697,54.0,225.0,"wenig Angebot, geringe Armut"
+04501043,Preußenpark,Charlottenburg-Wilmersdorf,1123,10.522,118.0,3.0,4.55,200.0,0.0,11.1,2.0,0.81,14.6,0.6410984848484849,54.0,225.0,"wenig Angebot, geringe Armut"
+02200210,Urbanstraße,Friedrichshain-Kreuzberg,1333,15.544,207.0,7.0,3.72,0.0,0.0,13.6,11.0,1.02,26.9,0.5537405303030303,53.0,243.0,unauffällig
+03601141,Arnimplatz,Pankow,868,14.779,128.0,2.0,3.48,60.0,0.0,10.1,12.0,1.29,17.0,0.5648674242424243,53.0,243.0,unauffällig
+12500928,Waidmannslust,Reinickendorf,725,10.47,76.0,2.0,3.45,30.0,0.0,6.1,8.0,0.6,270.5,0.6235795454545454,53.0,243.0,"wenig Angebot, geringe Armut"
+06200423,Schütte-Lanz-Straße,Steglitz-Zehlendorf,1200,19.951,239.0,7.0,4.78,140.0,1.0,9.4,5.0,1.03,51.0,0.4940814393939394,53.0,243.0,unauffällig
+06100103,Markelstraße,Steglitz-Zehlendorf,754,5.641,43.0,3.0,3.51,60.0,0.0,9.4,5.0,0.59,9.7,0.7945075757575757,53.0,243.0,"wenig Angebot, geringe Armut"
+04501147,Leon-Jessel-Platz,Charlottenburg-Wilmersdorf,593,13.699,81.0,3.0,7.39,30.0,0.0,5.9,8.0,0.8,33.1,0.5752840909090909,53.0,243.0,unauffällig
+07501030,Machonstraße,Tempelhof-Schöneberg,1087,26.786,291.0,3.0,4.79,130.0,1.0,13.4,6.0,1.09,41.9,0.43797348484848486,53.0,243.0,unauffällig
+11100204,Falkenberg West,Lichtenberg,1167,31.557,368.0,6.0,4.54,140.0,3.0,14.6,4.0,0.94,107.2,0.3963068181818181,53.0,243.0,"hohe Armut, Angebot ok"
+12100204,Schäfersee,Reinickendorf,1178,36.713,432.0,4.0,8.61,170.0,1.0,17.8,8.0,0.78,63.4,0.3548768939393939,52.0,251.0,"hohe Armut, Angebot ok"
+07601341,Diedersdorfer Weg,Tempelhof-Schöneberg,301,21.277,64.0,4.0,4.17,390.0,0.0,7.8,3.0,0.89,234.2,0.47230113636363635,52.0,251.0,unauffällig
+08200725,Mohriner Allee Nord,Neukölln,310,11.963,37.0,0.0,1.79,580.0,0.0,11.0,1.0,0.61,200.3,0.6010890151515151,52.0,251.0,unauffällig
+07300515,Taunusstraße,Tempelhof-Schöneberg,827,5.444,45.0,2.0,2.32,140.0,0.0,5.9,3.0,1.01,4.3,0.774621212121212,52.0,251.0,"wenig Angebot, geringe Armut"
+07200307,Bayerischer Platz,Tempelhof-Schöneberg,1074,10.904,117.0,4.0,4.24,60.0,0.0,9.6,3.0,0.96,21.6,0.6103219696969697,52.0,251.0,unauffällig
+11100308,Zingster Straße West,Lichtenberg,1689,40.214,679.0,4.0,6.13,170.0,2.0,16.4,4.0,0.84,150.2,0.3084753787878788,52.0,251.0,"hohe Armut, Angebot ok"
+04300416,Amtsgerichtsplatz,Charlottenburg-Wilmersdorf,1223,12.931,158.0,3.0,5.78,230.0,1.0,9.0,15.0,0.77,24.8,0.5887784090909092,52.0,251.0,unauffällig
+06100207,Mittelstraße,Steglitz-Zehlendorf,907,12.831,116.0,6.0,5.19,250.0,0.0,0.0,7.0,0.85,78.6,0.5840435606060607,52.0,251.0,unauffällig
+07300618,Ceciliengärten,Tempelhof-Schöneberg,1113,7.434,83.0,5.0,2.15,150.0,0.0,13.2,12.0,0.99,7.8,0.6737689393939394,52.0,251.0,"wenig Angebot, geringe Armut"
+02500832,Traveplatz,Friedrichshain-Kreuzberg,1269,16.304,207.0,5.0,5.07,110.0,0.0,7.4,8.0,1.18,18.9,0.5345643939393939,52.0,251.0,unauffällig
+04200311,Königin-Elisabeth-Straße,Charlottenburg-Wilmersdorf,723,16.911,122.0,1.0,5.84,480.0,0.0,1.5,4.0,1.06,47.8,0.5222537878787878,51.0,261.0,unauffällig
+02300314,Oranienplatz,Friedrichshain-Kreuzberg,711,36.2,257.0,8.0,5.1,130.0,1.0,16.8,12.0,1.36,32.7,0.3468276515151515,51.0,261.0,"hohe Armut, Angebot ok"
+08200729,Britzer Garten,Neukölln,288,11.785,34.0,3.0,3.84,830.0,0.0,0.0,1.0,0.78,446.6,0.594933712121212,51.0,261.0,unauffällig
+03400826,Tiroler Viertel,Pankow,1009,8.529,86.0,3.0,3.81,120.0,2.0,15.4,3.0,0.82,10.2,0.6420454545454546,51.0,261.0,"wenig Angebot, geringe Armut"
+06100205,Südende,Steglitz-Zehlendorf,1218,12.638,154.0,1.0,5.0,510.0,0.0,10.7,4.0,0.61,56.6,0.5755208333333334,51.0,261.0,unauffällig
+06200422,Oberhofer Platz,Steglitz-Zehlendorf,884,6.061,54.0,2.0,1.53,320.0,1.0,7.6,3.0,0.92,34.0,0.7147253787878787,51.0,261.0,"wenig Angebot, geringe Armut"
+02500830,Niederbarnimstraße,Friedrichshain-Kreuzberg,406,13.29,54.0,2.0,4.42,130.0,0.0,18.3,2.0,0.85,10.6,0.5627367424242424,51.0,261.0,unauffällig
+03400618,Rosenthal,Pankow,720,5.342,38.0,3.0,0.57,170.0,1.0,9.4,2.0,0.46,54.5,0.7682291666666667,51.0,261.0,"wenig Angebot, geringe Armut"
+05200421,Spandauer Straße,Spandau,725,29.931,217.0,1.0,4.8,80.0,0.0,22.4,2.0,0.78,99.4,0.3868371212121212,51.0,261.0,"hohe Armut, Angebot ok"
+05200418,Isenburger Weg,Spandau,495,7.172,36.0,1.0,4.94,420.0,0.0,0.0,0.0,0.57,84.6,0.6687973484848484,51.0,261.0,"wenig Angebot, geringe Armut"
+10100313,Alt-Marzahn,Marzahn-Hellersdorf,596,27.288,163.0,6.0,4.51,140.0,1.0,18.0,4.0,0.89,74.1,0.41358901515151514,51.0,261.0,unauffällig
+03300514,Blankenburg,Pankow,909,8.835,80.0,1.0,2.39,1020.0,2.0,3.7,2.0,0.82,179.4,0.6434659090909091,51.0,261.0,"wenig Angebot, geringe Armut"
+06200317,Lankwitz Süd,Steglitz-Zehlendorf,849,10.037,85.0,4.0,5.85,270.0,0.0,5.1,2.0,0.82,30.6,0.6164772727272727,51.0,261.0,"wenig Angebot, geringe Armut"
+09200715,Wista,Treptow-Köpenick,759,19.548,148.0,4.0,5.74,410.0,0.0,0.0,6.0,0.86,177.9,0.4862689393939394,51.0,261.0,unauffällig
+04300621,Richard-Wagner-Straße,Charlottenburg-Wilmersdorf,1222,20.65,252.0,3.0,4.59,30.0,1.0,18.0,11.0,0.89,40.2,0.4701704545454545,51.0,261.0,unauffällig
+04200206,Kranzallee,Charlottenburg-Wilmersdorf,367,12.944,48.0,1.0,5.78,790.0,0.0,0.0,1.0,0.86,73.5,0.556344696969697,50.0,276.0,unauffällig
+10100209,Lea-Grundig-Straße,Marzahn-Hellersdorf,1635,24.747,405.0,3.0,3.43,200.0,1.0,16.3,5.0,1.02,85.3,0.4367897727272727,50.0,276.0,unauffällig
+04500938,Hochmeisterplatz,Charlottenburg-Wilmersdorf,901,9.229,83.0,3.0,4.46,120.0,0.0,10.0,13.0,0.91,12.8,0.6245265151515151,50.0,276.0,"wenig Angebot, geringe Armut"
+09401635,Müggelheim,Treptow-Köpenick,924,3.887,36.0,3.0,3.0,1700.0,0.0,0.0,3.0,0.67,53.2,0.8011363636363635,50.0,276.0,"wenig Angebot, geringe Armut"
+06200314,Kaiser-Wilhelm-Straße,Steglitz-Zehlendorf,888,19.57,174.0,2.0,2.76,250.0,0.0,13.8,9.0,1.42,42.3,0.47182765151515144,50.0,276.0,unauffällig
+01200520,Bremer Straße,Mitte,945,21.976,208.0,4.0,5.32,80.0,3.0,16.4,4.0,1.02,22.2,0.4491003787878788,50.0,276.0,unauffällig
+10100314,Auersbergstraße,Marzahn-Hellersdorf,838,22.937,192.0,6.0,4.69,160.0,3.0,22.8,2.0,0.75,72.4,0.4384469696969697,50.0,276.0,unauffällig
+09100203,Plänterwald Ost,Treptow-Köpenick,717,25.926,186.0,4.0,8.99,240.0,0.0,6.1,3.0,0.83,121.0,0.4209280303030303,50.0,276.0,unauffällig
+09301227,Karolinenhof,Treptow-Köpenick,217,0.0,0.0,2.0,1.13,200.0,0.0,0.0,2.0,0.4,17.5,0.9535984848484849,50.0,276.0,"wenig Angebot, geringe Armut"
+04400729,Hundekehle,Charlottenburg-Wilmersdorf,377,3.483,13.0,1.0,4.09,720.0,0.0,0.0,1.0,0.4,70.0,0.7571022727272727,49.0,285.0,"wenig Angebot, geringe Armut"
+07601443,Töpchiner Weg,Tempelhof-Schöneberg,1492,18.409,275.0,4.0,3.96,300.0,0.0,10.5,9.0,1.47,26.0,0.4857954545454546,49.0,285.0,unauffällig
+07400826,Marienhöhe,Tempelhof-Schöneberg,550,20.562,113.0,4.0,7.52,170.0,0.0,6.8,2.0,0.82,85.4,0.45738636363636365,49.0,285.0,unauffällig
+08100105,Silbersteinstraße,Neukölln,872,40.762,355.0,3.0,7.74,40.0,0.0,16.1,5.0,1.47,41.9,0.248342803030303,49.0,285.0,"hohe Armut, Angebot ok"
+08100104,Wartheplatz,Neukölln,732,46.675,342.0,2.0,6.57,40.0,2.0,25.3,9.0,1.17,107.2,0.17305871212121213,49.0,285.0,"hohe Armut, Angebot ok"
+05200526,Rudolf-Wissell-Großsiedlung,Spandau,1020,45.181,461.0,0.0,7.65,370.0,0.0,15.8,2.0,1.03,243.0,0.1941287878787879,49.0,285.0,"hohe Armut, Angebot ok"
+03400619,Wilhelmsruh,Pankow,1371,8.922,122.0,4.0,1.48,210.0,1.0,12.5,14.0,0.87,55.3,0.6197916666666667,49.0,285.0,"wenig Angebot, geringe Armut"
+08100101,Hasenheide,Neukölln,503,29.63,149.0,5.0,4.85,150.0,0.0,9.7,8.0,1.08,138.4,0.3740530303030303,49.0,285.0,unauffällig
+04300622,Ernst-Reuter-Platz,Charlottenburg-Wilmersdorf,620,14.923,93.0,1.0,4.75,450.0,0.0,10.5,2.0,0.65,101.3,0.5241477272727273,49.0,285.0,unauffällig
+07400822,Lindenhofsiedlung,Tempelhof-Schöneberg,498,10.0,50.0,1.0,5.75,420.0,1.0,2.0,3.0,0.54,108.8,0.5935132575757576,48.0,294.0,unauffällig
+05200631,Wilhelmstadt Ost,Spandau,1099,33.156,364.0,3.0,4.83,310.0,0.0,12.3,6.0,1.03,175.3,0.33948863636363635,48.0,294.0,"hohe Armut, Angebot ok"
+10400938,Mahlsdorf Nord,Marzahn-Hellersdorf,1492,2.098,31.0,4.0,2.74,330.0,0.0,2.3,5.0,0.8,40.3,0.782907196969697,48.0,294.0,"wenig Angebot, geringe Armut"
+02400520,Barnimkiez,Friedrichshain-Kreuzberg,766,24.934,191.0,16.0,8.13,180.0,2.0,4.8,4.0,1.06,79.9,0.4024621212121212,48.0,294.0,unauffällig
+03601140,Malmöer Straße,Pankow,672,8.99,60.0,2.0,4.57,110.0,0.0,5.1,2.0,1.08,26.2,0.6079545454545454,48.0,294.0,unauffällig
+02500727,Forckenbeckplatz,Friedrichshain-Kreuzberg,784,10.298,81.0,5.0,4.34,140.0,2.0,11.1,11.0,0.9,23.5,0.5946969696969697,48.0,294.0,unauffällig
+02500728,Samariterviertel,Friedrichshain-Kreuzberg,1196,10.171,122.0,3.0,5.5,80.0,1.0,4.7,9.0,1.01,24.7,0.592092803030303,48.0,294.0,unauffällig
+04400834,Binger Straße,Charlottenburg-Wilmersdorf,348,7.163,25.0,3.0,4.85,70.0,0.0,14.9,3.0,0.47,23.6,0.6278409090909092,48.0,294.0,"wenig Angebot, geringe Armut"
+09200512,Wuhlheide,Treptow-Köpenick,523,22.394,117.0,4.0,4.1,580.0,2.0,15.8,4.0,0.76,224.3,0.4240056818181818,48.0,294.0,unauffällig
+06100210,Bismarckstraße,Steglitz-Zehlendorf,597,11.506,69.0,1.0,4.12,150.0,0.0,16.5,3.0,0.66,50.3,0.5672348484848485,48.0,294.0,unauffällig
+03400827,Trelleborger Viertel,Pankow,1196,9.88,118.0,2.0,3.44,150.0,1.0,8.6,3.0,1.36,11.9,0.5987215909090909,48.0,294.0,unauffällig
+03400828,Spiekermann Straße,Pankow,608,5.921,36.0,1.0,2.72,60.0,0.0,7.4,7.0,1.26,7.3,0.6657196969696969,48.0,294.0,"wenig Angebot, geringe Armut"
+12601031,Lübarser Straße,Reinickendorf,351,20.397,72.0,2.0,4.93,550.0,0.0,17.1,6.0,0.89,45.1,0.44412878787878785,48.0,294.0,unauffällig
+07100103,Frobenstraße,Tempelhof-Schöneberg,953,33.701,321.0,5.0,7.11,100.0,2.0,22.2,4.0,1.1,20.9,0.33238636363636365,48.0,294.0,"hohe Armut, Angebot ok"
+11100102,Dorf Falkenberg,Lichtenberg,752,21.85,164.0,1.0,3.7,830.0,0.0,22.4,2.0,0.65,326.8,0.4214015151515152,47.0,308.0,unauffällig
+02500726,Hausburgviertel,Friedrichshain-Kreuzberg,1018,12.075,123.0,1.0,5.77,220.0,0.0,4.9,6.0,0.93,44.8,0.5525568181818181,47.0,308.0,unauffällig
+05200423,Magistratsweg,Spandau,1034,43.927,454.0,1.0,8.7,180.0,1.0,25.9,2.0,1.36,154.9,0.08380681818181818,47.0,308.0,"hohe Armut, Angebot ok"
+07100205,Alvenslebenstraße,Tempelhof-Schöneberg,576,36.606,211.0,3.0,7.73,210.0,0.0,18.3,2.0,0.93,86.5,0.26728219696969696,47.0,308.0,"hohe Armut, Angebot ok"
+11300617,Fennpfuhlpark,Lichtenberg,508,33.846,172.0,5.0,6.34,180.0,1.0,9.9,2.0,1.29,71.2,0.31107954545454547,47.0,308.0,"hohe Armut, Angebot ok"
+12100103,Breitkopfbecken,Reinickendorf,835,35.484,296.0,5.0,9.88,100.0,0.0,21.0,5.0,0.9,67.2,0.2772253787878788,46.0,313.0,"hohe Armut, Angebot ok"
+02300417,Reichenberger Straße West,Friedrichshain-Kreuzberg,925,32.128,297.0,1.0,7.61,270.0,2.0,15.8,7.0,1.23,30.9,0.30729166666666663,46.0,313.0,"hohe Armut, Angebot ok"
+01400941,Londoner Straße,Mitte,423,33.652,142.0,2.0,6.69,200.0,0.0,8.4,2.0,1.31,92.2,0.296875,46.0,313.0,"hohe Armut, Angebot ok"
+05100211,An der Kappe,Spandau,795,19.018,151.0,3.0,4.94,590.0,1.0,11.8,5.0,0.78,121.7,0.44767992424242425,46.0,313.0,unauffällig
+10100312,Springpfuhl,Marzahn-Hellersdorf,2149,28.156,605.0,15.0,5.66,110.0,0.0,7.9,10.0,1.18,101.6,0.3510890151515152,46.0,313.0,unauffällig
+09300920,Dorf Altglienicke,Treptow-Köpenick,2352,13.779,324.0,9.0,3.03,420.0,0.0,13.6,11.0,0.76,167.4,0.5134943181818181,46.0,313.0,unauffällig
+09300921,Preußen Siedlung,Treptow-Köpenick,504,4.225,21.0,1.0,5.49,780.0,0.0,0.0,0.0,0.14,68.1,0.6884469696969697,46.0,313.0,"wenig Angebot, geringe Armut"
+08401242,Zittauer Straße,Neukölln,1006,12.939,130.0,3.0,4.41,280.0,1.0,13.3,4.0,0.73,72.2,0.5307765151515151,46.0,313.0,unauffällig
+09502043,Dammheide,Treptow-Köpenick,988,6.802,67.0,4.0,1.96,250.0,1.0,21.6,3.0,0.76,39.0,0.6133996212121212,46.0,313.0,"wenig Angebot, geringe Armut"
+03200205,Uhlandstraße,Pankow,1263,9.756,123.0,2.0,2.88,570.0,0.0,0.0,6.0,1.12,121.4,0.5778882575757576,45.0,322.0,unauffällig
+11401033,Gensinger Straße,Lichtenberg,1045,27.164,284.0,4.0,4.0,180.0,2.0,10.2,3.0,1.27,163.3,0.3522727272727273,45.0,322.0,unauffällig
+11100205,Wartenberg Süd,Lichtenberg,1130,36.691,415.0,2.0,5.77,100.0,3.0,15.6,2.0,1.42,110.8,0.2050189393939394,45.0,322.0,"hohe Armut, Angebot ok"
+03601452,Velodrom,Pankow,582,18.689,109.0,1.0,7.92,370.0,0.0,0.0,3.0,1.08,75.0,0.43821022727272724,45.0,322.0,unauffällig
+07400825,Friedrich-Karl-Straße,Tempelhof-Schöneberg,849,24.442,208.0,1.0,3.89,40.0,1.0,19.1,15.0,1.13,57.2,0.39086174242424243,45.0,322.0,unauffällig
+04300413,Klausenerplatz,Charlottenburg-Wilmersdorf,1239,20.909,259.0,2.0,4.65,150.0,2.0,10.8,15.0,1.1,81.9,0.40648674242424243,45.0,322.0,unauffällig
+04400832,Breite Straße,Charlottenburg-Wilmersdorf,720,4.533,33.0,3.0,2.91,10.0,0.0,9.5,4.0,0.85,42.7,0.657907196969697,44.0,328.0,"wenig Angebot, geringe Armut"
+11300618,Storkower Bogen,Lichtenberg,472,20.875,99.0,3.0,8.08,70.0,0.0,3.9,2.0,1.18,65.1,0.4012784090909091,44.0,328.0,unauffällig
+07501134,Hundsteinweg,Tempelhof-Schöneberg,1403,21.548,302.0,2.0,4.35,140.0,0.0,6.5,4.0,1.25,181.5,0.39488636363636365,44.0,328.0,unauffällig
+08100206,Flughafenstraße,Neukölln,965,32.628,315.0,3.0,6.29,40.0,2.0,19.5,7.0,1.3,41.5,0.2608901515151515,44.0,328.0,"hohe Armut, Angebot ok"
+08100313,Bouchéstraße,Neukölln,412,30.288,125.0,0.0,7.43,200.0,0.0,34.5,1.0,1.1,25.4,0.3006628787878788,44.0,328.0,"hohe Armut, Angebot ok"
+03400829,Arnold-Zweig-Straße,Pankow,780,12.744,99.0,2.0,4.19,240.0,0.0,19.6,5.0,1.05,8.2,0.5056818181818182,44.0,328.0,unauffällig
+09501737,Alt-Friedrichshagen,Treptow-Köpenick,1789,6.947,124.0,8.0,2.58,930.0,1.0,6.3,12.0,1.07,69.8,0.6022727272727273,44.0,328.0,unauffällig
+11100206,Wartenberg Nord,Lichtenberg,1470,37.363,549.0,5.0,6.64,90.0,1.0,19.1,5.0,1.25,142.0,0.1553030303030303,44.0,328.0,"hohe Armut, Angebot ok"
+11200512,Orankesee,Lichtenberg,627,14.436,91.0,2.0,4.27,450.0,0.0,6.1,5.0,1.13,95.0,0.4789299242424243,44.0,328.0,unauffällig
+10200630,Cecilienplatz,Marzahn-Hellersdorf,990,27.939,277.0,1.0,5.17,180.0,0.0,26.1,1.0,1.55,23.3,0.31534090909090906,43.0,337.0,unauffällig
+05300841,Siemensdamm,Spandau,544,19.905,108.0,1.0,2.76,380.0,2.0,10.5,4.0,1.35,146.5,0.40530303030303033,43.0,337.0,unauffällig
+08401246,Waltersdorfer Chaussee Ost,Neukölln,1281,25.0,320.0,2.0,6.62,600.0,0.0,4.8,2.0,1.02,269.0,0.36055871212121215,43.0,337.0,unauffällig
+06200419,Thermometersiedlung,Steglitz-Zehlendorf,601,27.955,168.0,0.0,5.64,480.0,0.0,18.0,3.0,1.16,48.8,0.31439393939393934,43.0,337.0,unauffällig
+12400721,Frohnau Ost,Reinickendorf,1109,5.306,59.0,1.0,2.51,630.0,2.0,5.6,9.0,0.85,147.2,0.6212121212121212,43.0,337.0,"wenig Angebot, geringe Armut"
+08200623,Park am Buschkrug,Neukölln,935,25.069,234.0,5.0,10.19,110.0,2.0,8.8,4.0,0.96,80.8,0.36197916666666663,43.0,337.0,unauffällig
+01100311,Karl-Marx-Allee,Mitte,1218,27.106,330.0,12.0,8.55,40.0,0.0,8.8,4.0,1.26,54.4,0.33428030303030304,43.0,337.0,unauffällig
+11300619,Rudolf-Seiffert-Park,Lichtenberg,882,16.686,147.0,8.0,6.88,40.0,1.0,7.5,5.0,0.98,58.4,0.44010416666666674,43.0,337.0,unauffällig
+11401136,Volkradstraße,Lichtenberg,773,24.373,188.0,5.0,7.84,210.0,1.0,14.5,6.0,0.85,63.0,0.3671875,43.0,337.0,unauffällig
+11100307,Zingster Straße Ost,Lichtenberg,1670,34.69,579.0,5.0,7.95,170.0,5.0,18.2,5.0,1.21,129.0,0.15269886363636362,42.0,346.0,"hohe Armut, Angebot ok"
+11401034,Tierpark,Lichtenberg,443,29.59,131.0,1.0,6.59,620.0,0.0,14.6,2.0,0.84,334.9,0.2779356060606061,42.0,346.0,unauffällig
+12400720,Frohnau West,Reinickendorf,1060,3.012,32.0,1.0,2.73,820.0,0.0,4.2,2.0,0.88,90.5,0.654592803030303,42.0,346.0,"wenig Angebot, geringe Armut"
+01100103,Lützowstraße,Mitte,631,20.424,129.0,5.0,5.83,140.0,2.0,19.3,6.0,0.83,55.1,0.3875473484848485,42.0,346.0,unauffällig
+10100311,Marzahner Chaussee,Marzahn-Hellersdorf,415,10.638,44.0,1.0,3.34,660.0,0.0,7.4,1.0,1.03,114.4,0.5232007575757576,42.0,346.0,unauffällig
+04200308,Branitzer Platz,Charlottenburg-Wilmersdorf,683,13.901,95.0,3.0,2.97,480.0,2.0,7.4,7.0,1.2,154.4,0.46709280303030304,42.0,346.0,unauffällig
+12400618,Heiligensee Nord,Reinickendorf,579,5.546,32.0,1.0,0.23,1120.0,0.0,0.0,2.0,1.32,79.0,0.6107954545454546,42.0,346.0,unauffällig
+11501238,Rummelsburg,Lichtenberg,901,7.361,66.0,4.0,7.66,520.0,0.0,6.9,4.0,0.54,53.2,0.5748106060606061,42.0,346.0,unauffällig
+03500934,Weißenseer Spitze,Pankow,1506,9.18,138.0,4.0,1.99,210.0,1.0,20.9,7.0,1.17,8.7,0.5523200757575757,42.0,346.0,unauffällig
+10300732,Buckower Ring,Marzahn-Hellersdorf,1012,21.12,214.0,4.0,4.99,310.0,1.0,11.7,6.0,0.82,446.3,0.3759469696969697,41.0,355.0,unauffällig
+03601142,Falkplatz,Pankow,1278,4.329,55.0,10.0,3.58,40.0,2.0,7.7,14.0,1.13,23.6,0.6164772727272727,41.0,355.0,"wenig Angebot, geringe Armut"
+07601237,Kirchstraße,Tempelhof-Schöneberg,612,9.715,59.0,4.0,1.92,140.0,3.0,8.7,5.0,1.29,65.5,0.5385890151515151,41.0,355.0,unauffällig
+04200205,Flatowallee,Charlottenburg-Wilmersdorf,257,7.009,18.0,1.0,5.89,400.0,0.0,0.0,1.0,0.83,72.7,0.5691287878787878,41.0,355.0,unauffällig
+05200634,Börnicker Straße,Spandau,393,8.31,33.0,2.0,2.57,580.0,1.0,10.7,5.0,0.74,224.6,0.5511363636363636,41.0,355.0,unauffällig
+02500729,Pettenkofer Straße,Friedrichshain-Kreuzberg,739,6.218,46.0,4.0,5.54,90.0,0.0,3.6,2.0,0.98,31.0,0.5916193181818183,41.0,355.0,unauffällig
+08401245,Frauenviertel,Neukölln,578,18.928,109.0,4.0,13.16,70.0,1.0,6.7,4.0,0.68,310.1,0.39725378787878785,41.0,355.0,unauffällig
+01100104,Körnerstraße,Mitte,615,29.18,179.0,5.0,6.28,140.0,1.0,25.3,2.0,0.97,97.1,0.24739583333333334,41.0,355.0,unauffällig
+12400616,Konradshöhe/Tegelort,Reinickendorf,869,6.257,54.0,3.0,5.79,490.0,0.0,0.0,3.0,0.51,148.1,0.5868844696969697,41.0,355.0,unauffällig
+08100310,Maybachufer,Neukölln,799,17.258,138.0,4.0,4.2,120.0,0.0,18.7,8.0,1.48,13.0,0.42258522727272724,41.0,355.0,unauffällig
+11401137,Erieseering,Lichtenberg,1198,32.819,393.0,9.0,8.15,90.0,2.0,16.5,1.0,1.07,163.2,0.18418560606060605,41.0,355.0,"hohe Armut, Angebot ok"
+03100103,Karower Chaussee,Pankow,1469,31.733,466.0,6.0,4.67,120.0,2.0,31.6,6.0,1.28,162.6,0.20241477272727273,40.0,366.0,"hohe Armut, Angebot ok"
+03501037,Rathaus Weißensee,Pankow,992,18.379,182.0,5.0,5.41,470.0,2.0,11.8,4.0,1.02,71.9,0.3953598484848485,40.0,366.0,unauffällig
+11400927,Victoriastadt,Lichtenberg,681,7.215,49.0,3.0,8.28,30.0,1.0,7.5,5.0,0.84,17.7,0.556344696969697,40.0,366.0,unauffällig
+02200212,Graefekiez Süd,Friedrichshain-Kreuzberg,1089,25.404,277.0,2.0,4.9,150.0,2.0,13.8,10.0,1.36,76.6,0.30965909090909094,40.0,366.0,unauffällig
+02200213,Graefekiez Nord,Friedrichshain-Kreuzberg,1046,13.525,141.0,4.0,3.69,170.0,0.0,14.6,16.0,1.3,39.7,0.44767992424242425,40.0,366.0,unauffällig
+02500834,Revaler Straße,Friedrichshain-Kreuzberg,1333,6.237,83.0,5.0,4.37,230.0,4.0,21.6,11.0,0.79,11.5,0.5776515151515151,40.0,366.0,unauffällig
+06400735,Wannsee,Steglitz-Zehlendorf,1345,4.586,62.0,4.0,1.51,890.0,1.0,9.2,7.0,0.63,931.8,0.6025094696969697,39.0,372.0,unauffällig
+08100103,Schillerpromenade Süd,Neukölln,760,29.146,222.0,3.0,5.98,90.0,0.0,23.7,8.0,0.97,226.7,0.20336174242424243,39.0,372.0,unauffällig
+02400522,Richard-Sorge-Viertel,Friedrichshain-Kreuzberg,1466,10.967,161.0,5.0,4.53,130.0,0.0,12.1,6.0,1.01,50.4,0.4815340909090909,39.0,372.0,unauffällig
+03601449,Michelangelostraße,Pankow,901,28.168,254.0,12.0,8.36,50.0,1.0,26.1,5.0,1.07,69.8,0.21472537878787878,39.0,372.0,unauffällig
+02300316,Köpenicker Straße,Friedrichshain-Kreuzberg,444,20.127,89.0,2.0,8.18,30.0,1.0,10.3,6.0,1.04,54.0,0.365530303030303,39.0,372.0,unauffällig
+10300733,Alt-Biesdorf,Marzahn-Hellersdorf,917,10.734,98.0,4.0,5.01,320.0,0.0,0.0,6.0,0.85,479.8,0.4950284090909091,39.0,372.0,unauffällig
+09200818,Spindlersfeld,Treptow-Köpenick,570,14.256,81.0,3.0,1.73,10.0,0.0,19.5,2.0,1.18,64.2,0.4372632575757576,39.0,372.0,unauffällig
+11300724,Roedeliusplatz,Lichtenberg,561,20.508,115.0,1.0,5.6,0.0,0.0,13.8,4.0,1.44,34.3,0.34375,38.0,379.0,unauffällig
+03200207,Herthaplatz,Pankow,1861,9.929,185.0,6.0,4.34,700.0,1.0,2.4,14.0,1.21,86.6,0.49857954545454547,38.0,379.0,unauffällig
+02200211,Chamissokiez,Friedrichshain-Kreuzberg,1513,12.286,186.0,7.0,2.68,170.0,2.0,13.4,21.0,1.05,101.8,0.46235795454545453,38.0,379.0,unauffällig
+07100204,Barbarossaplatz,Tempelhof-Schöneberg,1245,9.624,120.0,7.0,6.19,10.0,1.0,13.0,8.0,0.87,14.5,0.5106534090909092,38.0,379.0,unauffällig
+06200312,Komponistenviertel Lankwitz,Steglitz-Zehlendorf,755,12.709,96.0,2.0,4.69,260.0,0.0,13.4,6.0,0.9,74.5,0.446969696969697,38.0,379.0,unauffällig
+03601347,Helmholtzplatz,Pankow,1117,6.211,69.0,5.0,3.86,30.0,1.0,13.6,16.0,1.1,11.8,0.5582386363636364,38.0,379.0,unauffällig
+09100304,Baumschulenweg West,Treptow-Köpenick,1378,15.686,216.0,5.0,4.3,240.0,2.0,14.2,10.0,1.14,68.6,0.39867424242424243,37.0,385.0,unauffällig
+03300411,Karow Nord,Pankow,2257,24.335,549.0,8.0,6.32,290.0,2.0,13.6,11.0,1.12,84.6,0.2831439393939394,37.0,385.0,unauffällig
+10400837,Kaulsdorf Süd,Marzahn-Hellersdorf,1121,2.381,27.0,3.0,3.42,450.0,0.0,7.7,3.0,0.59,250.0,0.6041666666666666,37.0,385.0,unauffällig
+12500824,Ziekowstraße/Freie Scholle,Reinickendorf,1047,13.382,140.0,5.0,8.02,690.0,1.0,3.5,6.0,0.76,356.1,0.42850378787878785,37.0,385.0,unauffällig
+03701657,Thälmannpark,Pankow,555,17.799,99.0,5.0,7.29,210.0,1.0,16.1,3.0,1.0,31.9,0.37334280303030304,37.0,385.0,unauffällig
+02200208,Rathaus Yorckstraße,Friedrichshain-Kreuzberg,642,21.351,137.0,2.0,5.62,230.0,0.0,12.3,5.0,1.05,106.4,0.32646780303030304,37.0,385.0,unauffällig
+05200420,Staakener Straße,Spandau,771,13.179,102.0,0.0,5.65,820.0,0.0,10.3,6.0,0.79,114.9,0.4320549242424243,37.0,385.0,unauffällig
+10400939,Alt-Mahlsdorf,Marzahn-Hellersdorf,669,5.498,37.0,2.0,2.91,120.0,0.0,0.0,5.0,1.42,78.1,0.5655776515151515,37.0,385.0,unauffällig
+07200411,Julius-Leber-Brücke,Tempelhof-Schöneberg,318,12.5,40.0,2.0,8.76,60.0,1.0,8.9,1.0,1.05,24.3,0.4422348484848485,37.0,385.0,unauffällig
+07400824,Bosepark,Tempelhof-Schöneberg,1043,18.602,194.0,3.0,2.6,140.0,3.0,16.8,7.0,1.29,101.9,0.37073863636363635,37.0,385.0,unauffällig
+01100312,Heine-Viertel West,Mitte,1276,13.023,166.0,8.0,5.39,180.0,1.0,15.5,5.0,0.93,42.6,0.43631628787878785,37.0,385.0,unauffällig
+08100311,Reuterplatz,Neukölln,677,19.109,129.0,1.0,4.89,10.0,2.0,17.0,5.0,1.6,22.9,0.3648200757575758,37.0,385.0,unauffällig
+08100102,Schillerpromenade Nord,Neukölln,837,21.076,176.0,6.0,7.22,50.0,1.0,10.1,8.0,0.82,283.9,0.3326231060606061,37.0,385.0,unauffällig
+03601346,Gethsemanekirche,Pankow,763,5.89,45.0,2.0,3.97,160.0,0.0,9.7,3.0,1.36,9.8,0.5520833333333333,36.0,398.0,unauffällig
+08200730,Handwerker-Siedlung,Neukölln,341,16.964,58.0,6.0,3.8,250.0,1.0,13.7,5.0,1.13,139.0,0.3709753787878788,36.0,398.0,unauffällig
+01100310,Alexanderplatzviertel,Mitte,1035,15.77,163.0,5.0,6.24,160.0,0.0,18.4,5.0,0.83,51.4,0.38825757575757575,36.0,398.0,unauffällig
+06100101,Fichtenberg,Steglitz-Zehlendorf,729,6.022,44.0,3.0,3.93,430.0,0.0,5.6,6.0,0.91,129.9,0.546875,36.0,398.0,unauffällig
+06300527,Sundgauer Straße,Steglitz-Zehlendorf,975,5.662,55.0,5.0,5.85,260.0,1.0,9.7,4.0,0.69,42.5,0.5549242424242424,36.0,398.0,unauffällig
+09200511,Griechischer Park,Treptow-Köpenick,1924,26.823,516.0,7.0,6.66,160.0,1.0,15.1,14.0,1.12,179.0,0.20359848484848486,36.0,398.0,unauffällig
+12400619,Heiligensee,Reinickendorf,1042,6.221,65.0,2.0,5.9,1200.0,1.0,2.5,4.0,0.66,146.5,0.5409564393939394,36.0,398.0,unauffällig
+07100206,Großgörschenstraße,Tempelhof-Schöneberg,952,17.04,162.0,7.0,8.06,50.0,3.0,9.9,7.0,0.85,91.2,0.37618371212121215,36.0,398.0,unauffällig
+03501038,Hansastraße,Pankow,1083,18.384,199.0,3.0,4.88,330.0,0.0,11.2,2.0,1.04,147.8,0.3548768939393939,36.0,398.0,unauffällig
+04300412,Schlossgarten,Charlottenburg-Wilmersdorf,558,9.949,56.0,1.0,4.87,480.0,0.0,3.7,3.0,0.94,174.6,0.4834280303030303,36.0,398.0,unauffällig
+04300619,Alt-Lietzow,Charlottenburg-Wilmersdorf,951,20.693,197.0,4.0,7.05,10.0,1.0,11.2,10.0,1.07,80.2,0.31676136363636365,36.0,398.0,unauffällig
+10200627,Am Kienberg,Marzahn-Hellersdorf,526,23.352,123.0,4.0,5.17,210.0,1.0,19.6,1.0,0.98,197.9,0.2554450757575758,35.0,409.0,unauffällig
+09501736,Hirschgarten,Treptow-Köpenick,627,13.509,85.0,2.0,3.54,630.0,0.0,8.3,3.0,1.55,129.1,0.40435606060606066,35.0,409.0,unauffällig
+06300634,Lichterfelde West,Steglitz-Zehlendorf,1065,5.054,54.0,4.0,6.07,240.0,0.0,6.8,4.0,0.97,22.2,0.5539772727272727,35.0,409.0,unauffällig
+08200726,Hufeisensiedlung,Neukölln,902,20.339,183.0,5.0,11.07,180.0,0.0,10.6,7.0,0.87,128.7,0.3188920454545454,35.0,409.0,unauffällig
+08401244,Waßmannsdorfer Chaussee,Neukölln,1129,10.33,117.0,2.0,7.98,730.0,0.0,2.7,2.0,0.78,161.9,0.45975378787878785,34.0,413.0,unauffällig
+01100313,Heine-Viertel Ost,Mitte,1324,13.389,177.0,5.0,6.31,200.0,2.0,12.1,7.0,1.04,41.5,0.396780303030303,34.0,413.0,unauffällig
+01100308,Charitéviertel,Mitte,846,5.024,43.0,4.0,3.48,300.0,0.0,2.8,10.0,1.11,102.2,0.5506628787878788,34.0,413.0,unauffällig
+10100316,Landsberger Tor,Marzahn-Hellersdorf,590,13.192,78.0,6.0,5.68,300.0,1.0,14.5,3.0,0.43,281.9,0.40127840909090906,34.0,413.0,unauffällig
+10400941,Pilgramer Straße,Marzahn-Hellersdorf,1473,1.686,25.0,5.0,2.38,390.0,1.0,6.2,7.0,1.38,51.2,0.5793087121212122,34.0,413.0,unauffällig
+02300315,Lausitzer Platz,Friedrichshain-Kreuzberg,861,24.767,213.0,6.0,8.99,90.0,0.0,24.5,12.0,1.43,42.0,0.1950757575757576,34.0,413.0,unauffällig
+06400843,Thielallee,Steglitz-Zehlendorf,630,2.073,13.0,4.0,3.28,210.0,0.0,8.8,3.0,0.75,184.1,0.5681818181818181,33.0,419.0,unauffällig
+02400624,Weberwiese,Friedrichshain-Kreuzberg,1226,7.392,91.0,8.0,5.09,20.0,3.0,15.6,12.0,0.94,26.1,0.4791666666666667,33.0,419.0,unauffällig
+03601244,Humannplatz,Pankow,812,6.174,50.0,3.0,3.56,140.0,1.0,15.2,4.0,1.24,15.4,0.5172821969696969,33.0,419.0,unauffällig
+03601243,Rodenbergstraße,Pankow,809,6.228,50.0,1.0,3.57,170.0,0.0,14.7,7.0,1.51,8.4,0.5075757575757576,33.0,419.0,unauffällig
+07400720,Gontermannstraße,Tempelhof-Schöneberg,1426,22.122,315.0,1.0,6.29,300.0,0.0,18.0,8.0,1.07,98.9,0.23603219696969693,33.0,419.0,unauffällig
+02400521,Friedenstraße,Friedrichshain-Kreuzberg,1235,17.128,212.0,2.0,8.76,350.0,0.0,6.1,8.0,1.2,84.3,0.3366477272727273,33.0,419.0,unauffällig
+12500927,Wittenau Nord,Reinickendorf,1021,16.254,166.0,2.0,6.03,530.0,1.0,8.5,3.0,0.94,182.6,0.35984848484848486,33.0,419.0,unauffällig
+09501941,Friedrichshagener Straße,Treptow-Köpenick,302,13.49,41.0,6.0,4.72,100.0,0.0,6.9,3.0,1.39,92.8,0.3934659090909091,33.0,419.0,unauffällig
+06300630,Hindenburgdamm,Steglitz-Zehlendorf,695,16.838,117.0,3.0,5.35,170.0,0.0,9.3,6.0,1.23,87.7,0.35108901515151514,33.0,419.0,unauffällig
+07200413,Cheruskerstraße,Tempelhof-Schöneberg,881,9.049,80.0,9.0,6.82,170.0,1.0,12.4,9.0,0.98,21.7,0.45217803030303033,32.0,428.0,unauffällig
+04501150,Wilhelmsaue,Charlottenburg-Wilmersdorf,271,10.638,29.0,3.0,7.07,40.0,0.0,7.9,6.0,1.11,39.2,0.42684659090909094,32.0,428.0,unauffällig
+04300414,Schloßstraße,Charlottenburg-Wilmersdorf,1138,12.521,142.0,2.0,5.33,20.0,1.0,16.0,7.0,0.9,68.0,0.39796401515151514,32.0,428.0,unauffällig
+12400723,Hermsdorf Ost/Waldsee,Reinickendorf,1090,6.733,73.0,2.0,2.86,360.0,0.0,0.0,10.0,1.33,363.9,0.48342803030303033,32.0,428.0,unauffällig
+06300526,Zehlendorf Mitte,Steglitz-Zehlendorf,439,7.965,35.0,4.0,4.85,200.0,0.0,0.0,6.0,1.13,141.2,0.4675662878787879,32.0,428.0,unauffällig
+02300419,Wrangelkiez,Friedrichshain-Kreuzberg,1026,18.856,193.0,6.0,9.18,50.0,1.0,10.4,13.0,1.15,68.3,0.29876893939393934,32.0,428.0,unauffällig
+01200628,Lüneburger Straße,Mitte,362,10.929,40.0,2.0,5.26,450.0,0.0,9.9,4.0,0.7,360.1,0.4256628787878788,32.0,428.0,unauffällig
+07200409,Belziger Straße,Tempelhof-Schöneberg,987,9.261,91.0,8.0,5.72,160.0,2.0,14.3,13.0,0.99,24.0,0.45265151515151514,32.0,428.0,unauffällig
+09100408,Johannisthal Ost,Treptow-Köpenick,1288,19.643,253.0,3.0,5.42,280.0,1.0,16.3,9.0,1.35,80.8,0.2568655303030303,31.0,436.0,unauffällig
+10200629,Teterower Ring,Marzahn-Hellersdorf,1165,20.497,239.0,3.0,3.88,90.0,1.0,28.9,6.0,1.5,189.1,0.21046401515151517,31.0,436.0,unauffällig
+12400722,Hermsdorf West,Reinickendorf,1074,3.506,38.0,1.0,2.11,780.0,0.0,0.0,5.0,1.27,229.5,0.5288825757575758,30.0,438.0,unauffällig
+05400942,Alt-Gatow,Spandau,475,3.992,19.0,5.0,4.46,910.0,0.0,0.0,8.0,0.86,816.0,0.5258049242424242,30.0,438.0,unauffällig
+06300525,Zehlendorf Süd,Steglitz-Zehlendorf,748,17.568,131.0,4.0,19.55,70.0,3.0,34.1,3.0,0.62,99.5,0.2975852272727273,30.0,438.0,unauffällig
+11300722,Rathaus Lichtenberg,Lichtenberg,1353,12.317,167.0,5.0,6.87,280.0,0.0,7.3,3.0,1.3,46.1,0.38707386363636365,30.0,438.0,unauffällig
+07400721,Paradestraße,Tempelhof-Schöneberg,1015,16.754,170.0,6.0,4.87,700.0,2.0,17.5,5.0,0.87,409.6,0.3001893939393939,30.0,438.0,unauffällig
+07200414,Hohenfriedbergstraße,Tempelhof-Schöneberg,467,11.434,53.0,5.0,8.51,50.0,1.0,7.7,8.0,1.1,50.4,0.3946496212121212,30.0,438.0,unauffällig
+03200204,Blankenfelde,Pankow,246,3.503,9.0,0.0,5.05,1900.0,0.0,6.9,2.0,0.48,489.5,0.5187026515151516,29.0,444.0,unauffällig
+02300418,Reichenberger Straße Ost,Friedrichshain-Kreuzberg,778,19.317,150.0,8.0,8.24,100.0,2.0,21.8,15.0,1.43,43.3,0.20454545454545456,29.0,444.0,unauffällig
+10400835,Kaulsdorf Nord,Marzahn-Hellersdorf,1026,4.817,49.0,2.0,2.87,260.0,1.0,11.9,7.0,1.16,56.8,0.501657196969697,29.0,444.0,unauffällig
+04501151,Hildegardstraße,Charlottenburg-Wilmersdorf,834,7.955,66.0,0.0,6.82,280.0,0.0,6.1,13.0,1.2,39.0,0.4401041666666667,29.0,444.0,unauffällig
+02500835,Stralauer Kiez,Friedrichshain-Kreuzberg,986,14.731,145.0,3.0,5.67,150.0,2.0,18.4,6.0,1.1,43.9,0.3314393939393939,29.0,444.0,unauffällig
+03601245,Ostseestraße,Pankow,1399,13.546,190.0,3.0,5.73,150.0,1.0,37.1,6.0,1.02,35.6,0.34161931818181823,29.0,444.0,unauffällig
+01100207,Leipziger Straße,Mitte,1003,14.023,141.0,3.0,4.22,20.0,1.0,23.7,5.0,1.25,54.8,0.33948863636363635,29.0,444.0,unauffällig
+03400724,Wolfshagener Straße,Pankow,1262,15.385,194.0,2.0,6.24,230.0,0.0,9.8,8.0,1.34,74.8,0.3039772727272727,28.0,451.0,unauffällig
+11501340,Karlshorst Nord,Lichtenberg,1751,10.779,189.0,7.0,2.56,280.0,0.0,13.2,6.0,1.2,188.4,0.3863636363636364,28.0,451.0,unauffällig
+05200422,Werkstraße,Spandau,331,17.181,57.0,2.0,6.06,510.0,1.0,17.7,3.0,0.98,143.1,0.25591856060606066,28.0,451.0,unauffällig
+09401330,Wendenschloß,Treptow-Köpenick,247,0.0,0.0,0.0,3.91,680.0,0.0,0.0,1.0,2.63,62.9,0.529592803030303,28.0,451.0,unauffällig
+05400943,Jägerallee,Spandau,1734,3.888,67.0,8.0,3.68,490.0,0.0,4.6,4.0,1.01,292.5,0.5052083333333334,28.0,451.0,unauffällig
+09501940,Güterbahnhof Köpenick,Treptow-Köpenick,377,17.829,67.0,0.0,5.45,340.0,2.0,13.1,3.0,2.16,146.3,0.22135416666666666,28.0,451.0,unauffällig
+09100409,Landschaftspark Adlershof,Treptow-Köpenick,911,16.458,150.0,7.0,7.28,80.0,0.0,10.7,4.0,1.12,177.0,0.2421875,27.0,457.0,unauffällig
+03601453,Alter Schlachthof,Pankow,621,0.0,0.0,3.0,5.64,220.0,0.0,6.3,9.0,1.07,32.2,0.5191761363636364,27.0,457.0,unauffällig
+06400841,Zehlendorf Eiche,Steglitz-Zehlendorf,754,8.079,61.0,0.0,3.77,580.0,0.0,9.8,2.0,1.28,97.4,0.41240530303030304,27.0,457.0,unauffällig
+06300633,Augustaplatz,Steglitz-Zehlendorf,1402,10.142,142.0,3.0,4.82,130.0,1.0,8.0,12.0,1.31,87.7,0.38304924242424243,26.0,460.0,unauffällig
+10300734,Biesdorf Süd,Marzahn-Hellersdorf,1527,3.111,48.0,6.0,4.89,310.0,1.0,5.7,5.0,0.81,291.3,0.4876893939393939,26.0,460.0,unauffällig
+01100415,Invalidenstraße,Mitte,1582,6.961,110.0,9.0,5.77,140.0,1.0,9.1,9.0,1.39,22.7,0.4289772727272727,26.0,460.0,unauffällig
+04200207,Eichkamp,Charlottenburg-Wilmersdorf,326,0.0,0.0,2.0,6.54,2620.0,0.0,0.0,6.0,0.78,160.4,0.5040246212121212,26.0,460.0,unauffällig
+03400723,Garbátyplatz,Pankow,1304,11.512,150.0,4.0,5.62,280.0,0.0,17.2,9.0,1.41,21.6,0.34209280303030304,25.0,464.0,unauffällig
+03701555,Sredzkistraße,Pankow,886,4.619,41.0,2.0,5.82,180.0,0.0,15.2,4.0,0.99,11.6,0.46922348484848486,25.0,464.0,unauffällig
+03200309,Eddastraße,Pankow,919,6.863,63.0,3.0,6.18,270.0,2.0,7.9,3.0,0.85,117.3,0.42234848484848486,25.0,464.0,unauffällig
+03701556,Kollwitzplatz,Pankow,1244,5.152,64.0,6.0,5.17,30.0,2.0,18.1,6.0,1.03,10.9,0.46212121212121215,25.0,464.0,unauffällig
+12200515,Alt-Tegel,Reinickendorf,1278,15.072,193.0,6.0,10.26,350.0,0.0,25.4,9.0,0.84,111.1,0.23390151515151514,25.0,464.0,unauffällig
+09502042,Mittelheide,Treptow-Köpenick,612,6.387,39.0,0.0,0.66,1250.0,0.0,16.9,3.0,1.3,86.9,0.40672348484848486,24.0,469.0,unauffällig
+02200209,Viktoriapark,Friedrichshain-Kreuzberg,1362,14.643,199.0,3.0,7.5,200.0,0.0,17.9,14.0,1.26,81.9,0.19081439393939395,23.0,470.0,unauffällig
+01200626,Thomasiusstraße,Mitte,588,10.46,62.0,7.0,4.76,110.0,1.0,18.4,6.0,0.9,120.2,0.3444602272727273,23.0,470.0,unauffällig
+12500929,Lübars,Reinickendorf,674,5.655,38.0,1.0,4.11,1200.0,1.0,14.8,4.0,0.74,284.1,0.43063446969696967,23.0,470.0,unauffällig
+06300524,Berlepschstraße,Steglitz-Zehlendorf,775,10.526,82.0,3.0,5.68,370.0,0.0,1.1,1.0,1.54,172.2,0.3383049242424242,23.0,470.0,unauffällig
+03400721,Florakiez,Pankow,1904,6.325,120.0,6.0,4.34,150.0,2.0,21.9,19.0,1.11,35.7,0.40672348484848486,23.0,470.0,unauffällig
+04200309,Neu Westend,Charlottenburg-Wilmersdorf,879,8.166,72.0,3.0,4.47,270.0,0.0,10.0,3.0,1.04,185.7,0.3813920454545454,23.0,470.0,unauffällig
+09100101,Alt-Treptow,Treptow-Köpenick,1927,13.995,270.0,13.0,7.66,80.0,3.0,16.5,11.0,1.06,134.4,0.2111742424242424,23.0,470.0,unauffällig
+09501939,Bahnhofstraße,Treptow-Köpenick,1000,12.337,123.0,4.0,4.07,170.0,1.0,27.9,5.0,1.37,90.0,0.2663352272727273,22.0,477.0,unauffällig
+06300632,Schweizer Viertel,Steglitz-Zehlendorf,1904,6.493,124.0,4.0,9.42,190.0,0.0,5.1,6.0,1.01,91.0,0.3946496212121212,22.0,477.0,unauffällig
+03100101,Bucher Forst,Pankow,783,10.506,82.0,2.0,2.81,1560.0,1.0,33.1,7.0,0.99,347.7,0.3347537878787879,22.0,477.0,unauffällig
+03500936,Komponistenviertel Weißensee,Pankow,1475,13.183,194.0,10.0,6.69,140.0,2.0,17.1,8.0,1.06,92.4,0.24644886363636362,22.0,477.0,unauffällig
+01100414,Nordbahnhof,Mitte,930,6.107,57.0,1.0,5.39,150.0,0.0,9.9,1.0,1.15,57.2,0.4024621212121212,22.0,477.0,unauffällig
+10400940,Elsensee,Marzahn-Hellersdorf,717,3.096,22.0,1.0,2.32,180.0,0.0,5.9,3.0,1.54,194.0,0.45809659090909094,22.0,477.0,unauffällig
+03400725,Schlosspark,Pankow,1131,10.418,118.0,5.0,5.59,190.0,0.0,8.8,5.0,1.44,85.0,0.324810606060606,21.0,483.0,unauffällig
+11501339,Karlshorst West,Lichtenberg,1706,12.395,211.0,2.0,6.84,90.0,2.0,15.9,9.0,1.13,77.1,0.2578125,21.0,483.0,unauffällig
+01100205,Wilhelmstraße,Mitte,272,12.454,34.0,0.0,3.8,690.0,1.0,22.9,5.0,1.63,217.9,0.21425189393939392,20.0,485.0,unauffällig
+10300731,Oberfeldstraße,Marzahn-Hellersdorf,876,3.79,33.0,1.0,5.73,440.0,0.0,7.0,4.0,0.92,137.6,0.423532196969697,19.0,486.0,unauffällig
+05400944,Kladower Damm,Spandau,291,5.618,16.0,4.0,2.92,330.0,0.0,7.8,0.0,1.33,525.8,0.3960700757575758,19.0,486.0,unauffällig
+06300629,Botanischer Garten,Steglitz-Zehlendorf,737,6.036,44.0,3.0,4.69,120.0,0.0,6.9,4.0,1.25,151.6,0.3813920454545454,19.0,486.0,unauffällig
+01100309,Oranienburger Straße,Mitte,1387,10.974,152.0,11.0,6.58,110.0,2.0,17.6,10.0,1.46,47.8,0.24455492424242423,19.0,486.0,unauffällig
+03701554,Teutoburger Platz,Pankow,1399,5.446,76.0,5.0,6.13,60.0,1.0,15.8,10.0,1.03,28.5,0.39701704545454547,19.0,486.0,unauffällig
+03500935,Behaimstraße,Pankow,1019,8.994,92.0,2.0,5.13,110.0,2.0,36.7,12.0,1.28,34.4,0.30634469696969696,18.0,491.0,unauffällig
+03601348,Senefelderstraße,Pankow,886,4.398,39.0,5.0,5.49,90.0,2.0,18.5,6.0,1.1,17.6,0.4041193181818182,18.0,491.0,unauffällig
+03701658,Christburger Straße,Pankow,1004,6.343,64.0,5.0,7.13,40.0,2.0,14.4,11.0,1.13,28.3,0.3586647727272727,18.0,491.0,unauffällig
+03701659,Immanuelkirchstraße,Pankow,1252,6.808,85.0,4.0,9.35,140.0,0.0,15.3,8.0,1.05,25.5,0.3562973484848485,18.0,491.0,unauffällig
+03500933,Weißer See,Pankow,985,9.393,93.0,5.0,5.07,130.0,0.0,25.9,10.0,1.67,45.0,0.26728219696969696,17.0,495.0,unauffällig
+06400737,Nikolassee,Steglitz-Zehlendorf,1310,4.721,62.0,3.0,6.38,1720.0,0.0,0.0,7.0,1.07,208.9,0.3875473484848485,17.0,495.0,unauffällig
+10400836,Alt-Kaulsdorf,Marzahn-Hellersdorf,489,8.911,44.0,2.0,1.16,80.0,1.0,25.1,2.0,1.44,271.9,0.2831439393939394,16.0,497.0,unauffällig
+05200524,Döberitzer Weg,Spandau,513,9.761,50.0,2.0,3.88,780.0,0.0,16.7,2.0,1.36,381.4,0.24360795454545456,16.0,497.0,unauffällig
+01200629,Hansaviertel,Mitte,485,10.87,53.0,2.0,6.26,180.0,0.0,13.4,4.0,1.27,273.0,0.1796875,16.0,497.0,unauffällig
+04400728,Hagenplatz,Charlottenburg-Wilmersdorf,457,5.556,25.0,1.0,7.03,480.0,0.0,9.6,4.0,1.1,67.2,0.3572443181818182,15.0,500.0,unauffällig
+03400620,Schönholz,Pankow,464,10.634,49.0,4.0,5.61,0.0,1.0,22.8,1.0,1.28,116.7,0.18394886363636367,15.0,500.0,unauffällig
+06400842,Hüttenweg,Steglitz-Zehlendorf,782,2.448,19.0,2.0,3.35,220.0,1.0,11.1,5.0,1.4,140.2,0.3764204545454545,13.0,502.0,unauffällig
+01100416,Arkonaplatz,Mitte,1784,5.11,91.0,4.0,6.06,140.0,1.0,21.6,16.0,1.06,28.3,0.34872159090909094,13.0,502.0,unauffällig
+03601451,Anton-Saefkow-Park,Pankow,733,8.24,60.0,6.0,10.62,100.0,0.0,12.0,3.0,1.4,86.1,0.20454545454545456,13.0,502.0,unauffällig
+06400839,Fischerhüttenstraße,Steglitz-Zehlendorf,653,6.377,42.0,3.0,3.92,300.0,0.0,12.6,6.0,1.84,162.4,0.296875,13.0,502.0,unauffällig
+06300631,Goerzwerke,Steglitz-Zehlendorf,334,6.877,23.0,1.0,11.02,420.0,0.0,13.6,2.0,1.01,96.1,0.2637310606060606,13.0,502.0,unauffällig
+01100102,Großer Tiergarten,Mitte,212,6.122,13.0,6.0,4.75,450.0,0.0,12.6,0.0,1.04,486.4,0.30326704545454547,13.0,502.0,unauffällig
+06400736,Düppel,Steglitz-Zehlendorf,768,6.658,51.0,3.0,9.75,710.0,0.0,0.0,4.0,1.82,260.4,0.26396780303030304,12.0,508.0,unauffällig
+03100102,Klinikum Buch,Pankow,476,9.307,44.0,0.0,5.26,760.0,0.0,35.3,1.0,1.59,224.0,0.12050189393939395,12.0,508.0,unauffällig
+03200310,Krugpfuhl,Pankow,1290,9.373,121.0,9.0,10.77,140.0,2.0,27.6,8.0,1.37,137.3,0.08120265151515152,12.0,508.0,unauffällig
+03300412,Karow Bahnhof,Pankow,723,4.067,29.0,1.0,4.86,290.0,0.0,12.9,3.0,1.45,62.6,0.3380681818181818,11.0,511.0,unauffällig
+01100206,Unter den Linden,Mitte,208,5.584,12.0,0.0,3.91,700.0,0.0,16.8,4.0,1.12,204.4,0.30303030303030304,11.0,511.0,unauffällig
+03701660,Bötzowstraße,Pankow,1480,5.681,84.0,9.0,9.56,60.0,1.0,9.2,15.0,1.11,97.3,0.2890625,11.0,511.0,unauffällig
+06300528,Teltower Damm,Steglitz-Zehlendorf,1314,4.599,60.0,5.0,10.06,440.0,1.0,11.3,7.0,0.84,144.7,0.3179450757575758,11.0,511.0,unauffällig
+05200525,Pillnitzer Weg,Spandau,357,7.902,28.0,3.0,6.75,350.0,1.0,19.3,3.0,1.14,324.7,0.1321022727272727,10.0,515.0,unauffällig
+05400945,Kafkastraße,Spandau,514,2.863,15.0,0.0,3.4,1420.0,2.0,12.0,3.0,1.23,307.7,0.34517045454545453,10.0,515.0,unauffällig
+06400844,Dahlem,Steglitz-Zehlendorf,982,4.612,45.0,6.0,4.57,410.0,0.0,12.8,5.0,1.22,164.3,0.3006628787878788,9.0,517.0,unauffällig
+02200207,Gleisdreieck,Friedrichshain-Kreuzberg,446,4.681,21.0,4.0,6.51,280.0,1.0,15.2,2.0,0.92,132.3,0.2921401515151515,9.0,517.0,unauffällig
+02500836,Stralauer Halbinsel,Friedrichshain-Kreuzberg,977,4.427,43.0,5.0,6.88,230.0,0.0,6.6,4.0,1.17,254.5,0.2862215909090909,8.0,519.0,unauffällig
+06400840,Fischtal,Steglitz-Zehlendorf,823,3.099,26.0,3.0,3.9,470.0,0.0,12.6,5.0,1.24,289.3,0.30942234848484845,8.0,519.0,unauffällig
+03400722,Parkstraße,Pankow,491,6.111,30.0,5.0,7.03,120.0,2.0,16.5,7.0,1.95,108.2,0.15364583333333334,7.0,521.0,unauffällig
+09100202,Plänterwald West,Treptow-Köpenick,607,5.479,33.0,1.0,5.51,170.0,0.0,15.3,2.0,1.21,167.1,0.22395833333333334,7.0,521.0,unauffällig
+03200206,Pastor-Niemöller-Platz,Pankow,1042,5.659,59.0,2.0,9.32,150.0,0.0,13.3,16.0,2.24,213.8,0.11671401515151517,6.0,523.0,unauffällig
+03300413,Karow Ost,Pankow,469,3.748,18.0,1.0,7.14,580.0,0.0,6.2,3.0,1.59,181.8,0.25260416666666663,6.0,523.0,unauffällig
+03200308,Nisbléstraße,Pankow,727,3.995,29.0,2.0,9.79,80.0,0.0,17.7,4.0,1.18,72.1,0.2038352272727273,4.0,525.0,unauffällig
+06400838,Krumme Lanke,Steglitz-Zehlendorf,949,1.699,16.0,4.0,5.98,860.0,1.0,11.5,1.0,1.14,296.7,0.23058712121212122,4.0,525.0,unauffällig
+11100101,Dörfer Malchow-Wartenberg,Lichtenberg,422,4.077,17.0,9.0,7.44,460.0,0.0,19.4,3.0,1.04,465.9,0.14370265151515152,3.0,527.0,unauffällig
+12400617,Alt-Heiligensee,Reinickendorf,829,2.428,20.0,2.0,7.69,240.0,0.0,11.8,5.0,1.62,355.1,0.13257575757575757,2.0,528.0,unauffällig
+02400625,Wriezener Bahnhof,Friedrichshain-Kreuzberg,139,31.973,44.0,2.0,5.55,500.0,0.0,18.5,1.0,0.73,28.9,,,,keine Bewertung
+03300515,Blankenburger Süden,Pankow,3,,,0.0,16.26,700.0,0.0,15.9,1.0,0.93,417.5,,,,keine Bewertung
+03300517,Märchenland,Pankow,93,0.0,0.0,2.0,6.3,1000.0,0.0,5.4,0.0,0.27,613.3,,,,keine Bewertung
+03400831,Pankower Tor,Pankow,0,,,0.0,3.7,350.0,0.0,9.5,0.0,0.94,14.0,,,,keine Bewertung
+04200203,Olympiagelände,Charlottenburg-Wilmersdorf,172,9.884,17.0,1.0,2.65,720.0,0.0,2.1,2.0,0.28,267.2,,,,keine Bewertung
+04400725,Güterbahnhof Grunewald,Charlottenburg-Wilmersdorf,8,,,0.0,1.92,630.0,0.0,0.0,0.0,0.51,96.4,,,,keine Bewertung
+04400831,Messelpark,Charlottenburg-Wilmersdorf,165,0.0,0.0,2.0,5.64,140.0,0.0,0.0,1.0,1.04,101.2,,,,keine Bewertung
+05200419,Am Heideberg,Spandau,137,9.16,13.0,1.0,4.85,190.0,0.0,0.0,2.0,0.67,91.3,,,,keine Bewertung
+05300838,Gartenfeld,Spandau,234,,,0.0,2.32,680.0,0.0,0.0,0.0,0.36,136.0,,,,keine Bewertung
+05300840,Nonnendammallee,Spandau,66,52.308,35.0,0.0,2.52,620.0,0.0,5.8,1.0,0.75,92.4,,,,keine Bewertung
+06200418,Landweg,Steglitz-Zehlendorf,0,,,0.0,6.85,730.0,0.0,24.2,0.0,1.5,65.7,,,,keine Bewertung
+08200728,Ortolanweg,Neukölln,112,31.304,35.0,0.0,13.13,270.0,0.0,0.0,1.0,0.39,65.7,,,,keine Bewertung
+10100205,Gewerbegebiet Bitterfelder Straße,Marzahn-Hellersdorf,233,,,0.0,3.06,940.0,0.0,13.7,2.0,0.65,207.6,,,,keine Bewertung
+12200411,Schumacher-Quartier,Reinickendorf,35,,,0.0,2.45,660.0,0.0,0.0,0.0,0.93,23.0,,,,keine Bewertung

@@ -1,0 +1,60 @@
+import sys, os, pandas as pd, geopandas as gpd
+raw, out = sys.argv[1], sys.argv[2]
+os.makedirs(out, exist_ok=True)
+mss = gpd.read_file(f"{raw}/mss.geojson")
+spiel = gpd.read_file(f"{raw}/spiel.geojson")
+jfe = gpd.read_file(f"{raw}/jfe.geojson")
+print("MSS kom:", mss["kom"].value_counts().to_dict())
+print("JFE e_art:", jfe["e_art"].value_counts().to_dict())
+spiel["plr_id"] = spiel["plannr"].astype(str).str.zfill(8)
+spiel["nettospfl"] = pd.to_numeric(spiel["nettospfl"], errors="coerce")
+print("Spielplätze ohne passende PLR:", (~spiel.plr_id.isin(mss.plr_id)).sum(), "fehlende Fläche:", spiel.nettospfl.isna().sum())
+sp = spiel.groupby("plr_id").agg(spielplaetze=("plr_id","size"), spielflaeche_m2=("nettospfl","sum")).reset_index()
+jfe["geometry"] = jfe.geometry.representative_point()
+jj = gpd.sjoin(jfe, mss[["plr_id","geometry"]], how="left", predicate="within")
+print("JFE ohne PLR:", jj.plr_id.isna().sum())
+jp = jj.groupby("plr_id").agg(jfe=("plr_id","size"), jfe_plaetze=("e_platz", lambda s: pd.to_numeric(s, errors="coerce").sum())).reset_index()
+df = mss[["plr_id","plr_name","bez_id","ew","s4","d4","kom","geometry"]].merge(sp, on="plr_id", how="left").merge(jp, on="plr_id", how="left")
+for c in ["spielplaetze","spielflaeche_m2","jfe","jfe_plaetze"]: df[c] = df[c].fillna(0)
+df.loc[df.kom != "gültig", ["s4","d4"]] = None  # Platzhalter (z.B. -9999) für ungültige PLR entfernen
+df["ew"] = pd.to_numeric(df["ew"], errors="coerce")
+df["m2_spiel_pro_100_ew"] = (df.spielflaeche_m2 / df.ew * 100).round(1)
+# Kinder unter 15 je PLR: Statistischer Bericht A I 16 (Standard: 30.06.2026, 2026h01), Tabelle T2
+t2 = pd.read_excel(f"{raw}/" + os.environ.get("EWR_FILE","sb_a_i_16_2026h01.xlsx"), sheet_name="T2", header=None, dtype=object)
+t2 = t2[t2[0].astype(str).str.fullmatch(r"\d{2}") & t2[3].astype(str).str.fullmatch(r"\d{2}")]
+t2 = pd.DataFrame({"plr_id": t2[0].astype(str)+t2[1].astype(str)+t2[2].astype(str)+t2[3].astype(str),
+                   "kinder_u6": pd.to_numeric(t2[5], errors="coerce"), "kinder_6_15": pd.to_numeric(t2[6], errors="coerce"),
+                   "jugend_15_18": pd.to_numeric(t2[7], errors="coerce")})
+print("T2 PLR:", len(t2), "davon in MSS:", t2.plr_id.isin(df.plr_id).sum())
+df = df.merge(t2, on="plr_id", how="left")
+df["kinder_u15"] = df.kinder_u6 + df.kinder_6_15
+df["arme_kinder_schaetzung"] = (df.s4/100*df.kinder_u15).round()
+df["m2_spiel_pro_kind"] = (df.spielflaeche_m2 / df.kinder_u15).round(2)
+df["jfe_pro_1000_kinder_u18"] = (df.jfe / (df.kinder_u15+df.jugend_15_18) * 1000).round(2)
+ok = df.s4.notna() & (df.kom == "gültig")
+df.loc[ok,"rang_armut"] = df.loc[ok,"s4"].rank(pct=True)
+df.loc[ok,"rang_wenig_spiel"] = 1 - df.loc[ok,"m2_spiel_pro_kind"].rank(pct=True)
+df["luecke_index"] = ((df.rang_armut + df.rang_wenig_spiel)/2).round(3)
+bez = {"01":"Mitte","02":"Friedrichshain-Kreuzberg","03":"Pankow","04":"Charlottenburg-Wilmersdorf","05":"Spandau","06":"Steglitz-Zehlendorf","07":"Tempelhof-Schöneberg","08":"Neukölln","09":"Treptow-Köpenick","10":"Marzahn-Hellersdorf","11":"Lichtenberg","12":"Reinickendorf"}
+df.insert(2, "bezirk", df.bez_id.map(bez))
+t = df.drop(columns="geometry")
+t.to_csv(f"{out}/kinderarmut_plr.csv", index=False)
+with pd.ExcelWriter(f"{out}/kinderarmut_plr.xlsx") as w:
+    t.sort_values("luecke_index", ascending=False).to_excel(w, sheet_name="alle_PLR", index=False)
+df.to_crs("EPSG:4326").to_file(f"{out}/kinderarmut_plr.geojson", driver="GeoJSON")
+print("\nKorrelation s4 vs m2/Kind:", round(df.loc[ok,["s4","m2_spiel_pro_kind"]].corr(method="spearman").iloc[0,1],3))
+print("Korrelation s4 vs m2/100EW:", round(df.loc[ok,["s4","m2_spiel_pro_100_ew"]].corr(method="spearman").iloc[0,1],3))
+print("Korrelation s4 vs JFE:", round(df.loc[ok,["s4","jfe"]].corr(method="spearman").iloc[0,1],3))
+q = pd.qcut(df.loc[ok,"s4"], 4, labels=["Q1 (arm wenig)","Q2","Q3","Q4 (arm viel)"])
+g = df[ok].groupby(q, observed=True).agg(plr=("plr_id","size"), kinder=("kinder_u15","sum"), arme_kinder=("arme_kinder_schaetzung","sum"), s4_med=("s4","median"), ew=("ew","sum"), spiel_m2=("spielflaeche_m2","sum"), jfe=("jfe","sum"), ohne_spielplatz=("spielplaetze", lambda s:(s==0).sum()))
+g["m2_pro_kind"]=(g.spiel_m2/g.kinder).round(1); g["m2_pro_100_ew"]=(g.spiel_m2/g.ew*100).round(1); g["jfe_pro_100k_ew"]=(g.jfe/g.ew*1e5).round(1)
+print(g.to_string())
+print("\nTop 15 Lücke:")
+print(t[ok].sort_values("luecke_index",ascending=False)[["plr_name","bezirk","ew","s4","spielplaetze","kinder_u15","m2_spiel_pro_kind","jfe","luecke_index"]].head(15).to_string(index=False))
+import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+fig, ax = plt.subplots(1, 2, figsize=(14, 6))
+df.plot(column="s4", cmap="Reds", legend=True, ax=ax[0], missing_kwds={"color":"lightgrey"}, edgecolor="white", linewidth=0.1)
+ax[0].set_title("Kinderarmut: Anteil unter 15 J. in SGB II (%) – MSS 2025"); ax[0].axis("off")
+df.plot(column="m2_spiel_pro_kind", cmap="Greens", legend=True, ax=ax[1], vmax=df.m2_spiel_pro_kind.quantile(0.95), missing_kwds={"color":"lightgrey"}, edgecolor="white", linewidth=0.1)
+ax[1].set_title("Öffentliche Spielfläche (m²) pro Kind unter 15"); ax[1].axis("off")
+plt.tight_layout(); plt.savefig(f"{out}/prima_privire.png", dpi=150)
